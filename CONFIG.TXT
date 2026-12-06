@@ -1,0 +1,7 @@
+CPU : 80486
+video : svga
+ram : 16 mo
+sound : sb16
+os : win95
+internet : yes
+utilisation : 1998, 1999, 2000, 2001, 2002, 2003

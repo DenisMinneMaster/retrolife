@@ -1,0 +1,41 @@
+Un objet JSON de la forme {"contacts": [ ... ]} contenant exactement
+{BATCH_SIZE} éléments. Chaque élément a cette structure :
+
+{
+  "person": {
+    "name_hint": "Prénom Nom",
+    "sex": "M | F",
+    "birth_year": 1948,
+    "residence_hint": "commune ou lieu",
+    "description": "1 à 2 phrases"
+  },
+  "link": {
+    "type": "{LINK_TYPE}",
+    "qualifiers": [],
+    "status": "ACTIVE | DISTANT | ESTRANGED | BROKEN | DECEASED",
+    "start": "AAAA ou AAAA-MM",
+    "origin": "comment ils se sont connus",
+    "closeness": 1 à 5,
+    "tone": "WARM | AFFECTIONATE | FORMAL | RESPECTFUL | COLD | TENSE | CONFLICTUAL | DEPENDENT",
+    "address": {
+      "from_to_to": { "form": "nom d'appel", "pronoun": "TU | VOUS" },
+      "to_from":    { "form": "nom d'appel", "pronoun": "TU | VOUS" }
+    },
+    "shared_context": {
+      "summary": "une phrase",
+      "recurring_topics": [],
+      "sensitive_topics": [],
+      "meeting": { "place": "", "frequency": "DAILY | WEEKLY | MONTHLY | QUARTERLY | YEARLY | RARE | NEVER" }
+    },
+    "communication": {
+      "channels": [ { "channel": "VISIT | LETTER | GREETING_CARD | PHONE | EMAIL | INSTANT_MESSAGING | FORUM | NONE",
+                      "frequency": "même liste que ci-dessus" } ],
+      "contact_details_needed": ["POSTAL_ADDRESS | EMAIL | PHONE"]
+    },
+    "computer": {
+      "importance": "NONE | RARE | REGULAR | MAJOR",
+      "document_types": [],
+      "machine_role": null
+    }
+  }
+}

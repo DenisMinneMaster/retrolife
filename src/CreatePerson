@@ -1,0 +1,9 @@
+{
+    "status": "",
+    "relationship_manager_filename": "relations.json",
+    "owner_id": "",
+    "project_vars": {
+        "module_CreatePerson": "DONE",
+        "working_module": null
+    }
+}

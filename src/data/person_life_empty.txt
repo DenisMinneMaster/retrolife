@@ -1,0 +1,226 @@
+
+{
+  "metadata": {
+    "project_id": "RETROLIFE_0001",
+    "schema_version": "1.0",
+    "generation_date": "",
+    "source_file": "",
+    "language": "fr-BE",
+    "country": "BE",
+    "generation_status": "draft"
+  },
+  "identity": {
+    "person_id": "PERSON_001",
+    "first_name": "",
+    "middle_names": [],
+    "last_name": "",
+    "nickname": "",
+    "gender": "",
+    "birth": {
+      "date": "",
+      "place": "",
+      "country": ""
+    },
+    "nationality": [],
+    "marital_status": "",
+    "profile_summary": "",
+    "occupation_title": ""
+  },
+  "physical": {
+    "sex": "",
+    "height_cm": null,
+    "weight_kg": null,
+    "body_type": "",
+    "hair": {
+      "color": "",
+      "style": "",
+      "description": ""
+    },
+    "eyes": {
+      "color": ""
+    },
+    "skin": "",
+    "distinctive_features": [],
+    "clothing_style": ""
+  },
+  "origins": {
+    "birthplace": "",
+    "birth_country": "",
+    "family_background": "",
+    "social_background": "",
+    "childhood": "",
+    "parents": {
+      "father_id": null,
+      "mother_id": null
+    },
+    "siblings": []
+  },
+  "personality": {
+    "character": "",
+    "temperament": "",
+    "positive_traits": [],
+    "negative_traits": [],
+    "strengths": [],
+    "weaknesses": [],
+    "fears": [],
+    "ambitions": [],
+    "values": [],
+    "social_behavior": "",
+    "habits": [],
+    "daily_routine": ""
+  },
+  "beliefs": {
+    "religion": "",
+    "religious_practice": "",
+    "political_orientation": "",
+    "personal_values": [],
+    "worldview": ""
+  },
+  "languages": {
+    "native_language": "",
+    "spoken_languages": []
+  },
+  "residence": {
+    "current_address": {
+      "street": "",
+      "number": "",
+      "postal_code": "",
+      "city": "",
+      "region": "",
+      "country": ""
+    },
+    "housing_type": "",
+    "ownership": "",
+    "description": "",
+    "household_members": [],
+    "rooms": [],
+    "neighborhood": "",
+    "previous_residences": []
+  },
+  "family": {
+    "spouse_id": null,
+    "children": [],
+    "family_relationships": "",
+    "family_habits": [],
+    "important_family_dates": []
+  },
+  "relationships": {
+    "romantic_history": [],
+    "current_relationship": null,
+    "relationship_quality": "",
+    "previous_relationships": []
+  },
+  "social_circle": {
+    "friends": [],
+    "colleagues": [],
+    "neighbors": [],
+    "acquaintances": [],
+    "social_habits": []
+  },
+  "education": {
+    "education_level": "",
+    "schools": [],
+    "training": [],
+    "skills": []
+  },
+  "professional_life": {
+    "employment_status": "",
+    "current_employer": {
+      "name": "",
+      "industry": "",
+      "location": ""
+    },
+    "job_title": "",
+    "job_description": "",
+    "start_date": "",
+    "work_schedule": "",
+    "salary": {
+      "amount": null,
+      "currency": "",
+      "period": ""
+    },
+    "colleagues": [],
+    "career_history": [],
+    "professional_habits": []
+  },
+  "financial_situation": {
+    "economic_level": "",
+    "income_sources": [],
+    "bank_accounts": [],
+    "loans": [],
+    "mortgage": null,
+    "savings": null,
+    "monthly_expenses": [],
+    "financial_habits": ""
+  },
+  "health": {
+    "general_condition": "",
+    "medical_history": [],
+    "chronic_conditions": [],
+    "allergies": [],
+    "medications": [],
+    "medical_contacts": [],
+    "vaccinations": [],
+    "medical_habits": []
+  },
+  "lifestyle": {
+    "daily_routine": [],
+    "weekly_routine": [],
+    "food_preferences": [],
+    "smoking": "",
+    "alcohol_consumption": "",
+    "sports": [],
+    "transportation": "",
+    "shopping_habits": [],
+    "household_habits": []
+  },
+  "interests": {
+    "hobbies": [],
+    "sports": [],
+    "music": [],
+    "movies": [],
+    "books": [],
+    "television": [],
+    "games": [],
+    "technology": [],
+    "other_interests": []
+  },
+  "travel": {
+    "travel_habits": "",
+    "favorite_destinations": [],
+    "past_trips": [],
+    "planned_trips": [],
+    "travel_companions": []
+  },
+  "administrative_life": {
+    "bank": [],
+    "insurance": [],
+    "telephone_provider": null,
+    "internet_provider": null,
+    "subscriptions": [],
+    "vehicles": [],
+    "official_documents": [],
+    "administrative_contacts": []
+  },
+  "digital_profile": {
+    "computer_owner": true,
+    "computer_usage": [],
+    "computer_skill_level": "",
+    "typing_skill": "",
+    "internet_usage": "",
+    "email_usage": "",
+    "favorite_applications": [],
+    "file_organization": "",
+    "computer_habits": [],
+    "typical_documents": [],
+    "digital_personality": "",
+    "privacy_habits": ""
+  },
+  "personality_constraints": {
+    "fixed_facts": [],
+    "inferred_facts": [],
+    "invented_facts": [],
+    "unknown_facts": [],
+    "contradictions": []
+  }
+}

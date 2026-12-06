@@ -1,0 +1,29 @@
+[main]
+version = 0.1
+
+[ia_action]
+codegenerator = openrouter-or
+phase2maxretry=15
+
+[ia-ollama]
+name=ia-ollama
+waittime = 300
+smallwaittime=90
+maxTries=15
+count = 1
+api_key_0 = 
+timeout = 3000
+url = 192.168.129.106:11434
+model = qwen3.5:27b
+
+[ia-openrouter-or]
+name=openrouter-or
+waitTime = 300
+smallWaitTime=90
+maxTries=15
+count = 2
+api_key_0 = 
+model_0 = openai/free
+api_key_1 = 
+model_1 = openai/free
+

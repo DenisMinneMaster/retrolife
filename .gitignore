@@ -1,0 +1,25 @@
+# Environnements virtuels
+venv/
+.venv/
+env/
+
+# Fichiers compilés / cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Packaging
+build/
+dist/
+*.egg-info/
+
+# Secrets et configuration locale
+.env
+*.key
+src/config.ini
+
+# IDE
+.vscode/
+.idea/
+

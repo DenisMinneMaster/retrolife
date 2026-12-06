@@ -1,0 +1,500 @@
+{
+  "metadata": {
+    "project_id": "RETROLIFE_0001",
+    "schema_version": "1.0",
+    "generation_date": "2025-01-01",
+    "source_file": "base_work.json",
+    "language": "fr-BE",
+    "country": "BE",
+    "generation_status": "draft"
+  },
+  "identity": {
+    "person_id": "PERSON_001",
+    "first_name": "Antoine",
+    "middle_names": [
+      "Joseph"
+    ],
+    "last_name": "Delacroix",
+    "nickname": "Anto",
+    "gender": "homme",
+    "birth": {
+      "date": "1933-04-14",
+      "place": "Libramont-Beaulieu",
+      "country": "Belgium"
+    },
+    "nationality": [
+      "Belgique"
+    ],
+    "marital_status": "célibataire",
+    "profile_summary": "Antoine Delacroix est un curé de paroisse belge, né en 1933. Il est profondément engagé dans la vie de sa commune et très aimé de ses paroissiens. Durant la période 1998-2003, il est actif jusqu'en 1999 puis retraité, mais reste impliqué dans la paroisse Saint-Rémy à Mons.",
+    "occupation_title": "Curé de paroisse"
+  },
+  "physical": {
+    "sex": "homme",
+    "height_cm": 185,
+    "weight_kg": 102,
+    "body_type": "obèse",
+    "hair": {
+      "color": "blanc/gris",
+      "style": "rasé",
+      "description": "Chevelure rare, rasée sur le dessus; des blancs persistants sont visibles."
+    },
+    "eyes": {
+      "color": "bleu"
+    },
+    "skin": "clair",
+    "distinctive_features": [
+      "voix posée",
+      "bonté visible",
+      "pratiques régulières de prière"
+    ],
+    "clothing_style": "costumes-cravates, chemises à carreaux, blazers, écharpes"
+  },
+  "origins": {
+    "birthplace": "Libramont-Beaulieu",
+    "birth_country": "Belgium",
+    "family_background": "Famille bourgeoise modeste, catholique, vivant à Libramont-Beaulieu.",
+    "social_background": "Milieu rural et commerçant du Hainaut, avec une forte identité de communauté.",
+    "childhood": "Enfant à Libramont-Beaulieu, il a grandi dans une famille où l'Église était centrale. Il a été formé à la foi et à la vie paroissiale dès son enfance.",
+    "parents": {
+      "father_id": "P_INV_001",
+      "mother_id": "P_INV_002"
+    },
+    "siblings": []
+  },
+  "personality": {
+    "character": "De nature réfléchie, serviable et attachée aux traditions. Il évite le conflit mais a des principes.",
+    "temperament": "stable, posée, parfois réservée.",
+    "positive_traits": [
+      "bienveillant",
+      "loyal",
+      "cultivé",
+      "généreux"
+    ],
+    "negative_traits": [
+      "têtu",
+      "solitaire",
+      "gênant parfois",
+      "obsédé par la routine"
+    ],
+    "strengths": [
+      "excellente mémoire",
+      "pédagogie",
+      "capacité d'écoute"
+    ],
+    "weaknesses": [
+      "difficulté à déléguer",
+      "manque d'ambition sociale",
+      "soucci du regard des autres"
+    ],
+    "fears": [
+      "la solitude après la mort des proches",
+      "la dépravation dans la foi",
+      "l'échec du ministère"
+    ],
+    "ambitions": [
+      "Maintenir la tradition paroissiale",
+      "Éduquer les jeunes au catholicisme",
+      "Renforcer les liens avec la commune"
+    ],
+    "values": [
+      "foi",
+      "service",
+      "fraternité",
+      "ordre"
+    ],
+    "social_behavior": "Il parle peu, mais écoute beaucoup; il a une présence calme et respectueuse.",
+    "habits": [
+      "Lever à 7 heures",
+      "Tenir un journal intime",
+      "Prendre le café le matin",
+      "Lire la presse locale"
+    ],
+    "daily_routine": "Le matin, il prie, prend le café et prépare ses visites. Le jour, il administre la paroisse, rencontre les familles et prépare les offices. Le soir, il lit ou écrit dans son journal."
+  },
+  "beliefs": {
+    "religion": "catholique",
+    "religious_practice": "Messe chaque dimanche, messe en semaine, prières du chapelet, visite aux malades",
+    "political_orientation": "centre",
+    "personal_values": [
+      "foi",
+      "service",
+      "pardon"
+    ],
+    "worldview": "Le monde est ordonné par Dieu; la communauté est essentielle."
+  },
+  "languages": {
+    "native_language": "français",
+    "spoken_languages": [
+      "français",
+      "néerlandais"
+    ]
+  },
+  "residence": {
+    "current_address": {
+      "street": "Rue de la Boussole",
+      "number": "12",
+      "postal_code": "7000",
+      "city": "Mons",
+      "region": "Hainaut",
+      "country": "Belgium"
+    },
+    "housing_type": "maison",
+    "ownership": "propriétaire",
+    "description": "Maison familiale avec un petit jardin, située près du centre-ville, comprenant plusieurs pièces et un bureau.",
+    "household_members": [
+      "PERSON_001"
+    ],
+    "rooms": [
+      "Salon",
+      "Cuisine",
+      "Salle à manger",
+      "Chambre",
+      "Bureau",
+      "Salle de bain",
+      "Cellier"
+    ],
+    "neighborhood": "Centre-ville de Mons",
+    "previous_residences": [
+      {
+        "street": "Rue du Collège",
+        "number": "1",
+        "postal_code": "7000",
+        "city": "Libramont-Beaulieu",
+        "region": "Hainaut",
+        "country": "Belgium"
+      }
+    ]
+  },
+  "family": {
+    "spouse_id": null,
+    "children": [],
+    "family_relationships": "Le personnage est célibataire; il entretient des liens avec ses parents et la communauté paroissiale.",
+    "family_habits": [
+      "Préparation des offices religieux",
+      "Visite aux malades"
+    ],
+    "important_family_dates": [
+      "Naissance du personnage : 14 avril 1933"
+    ]
+  },
+  "relationships": {
+    "romantic_history": [],
+    "current_relationship": null,
+    "relationship_quality": "N/A",
+    "previous_relationships": []
+  },
+  "social_circle": {
+    "friends": [
+      "P_INV_003"
+    ],
+    "colleagues": [],
+    "neighbors": [
+      "P_INV_004"
+    ],
+    "acquaintances": [
+      "P_INV_005"
+    ],
+    "social_habits": [
+      "Discussions autour du café",
+      "Participation aux veillées",
+      "Aide aux devoirs (un soir par mois)"
+    ]
+  },
+  "education": {
+    "education_level": "Baccalauréat",
+    "schools": [
+      {
+        "name": "Collège Saint-Rémy",
+        "location": "Libramont-Beaulieu",
+        "country": "Belgium",
+        "type": "Collège"
+      },
+      {
+        "name": "Collège communal de Libramont-Beaulieu",
+        "location": "Libramont-Beaulieu",
+        "country": "Belgium",
+        "type": "Collège"
+      }
+    ],
+    "training": [
+      {
+        "name": "École de candidature diocésaine",
+        "location": "Mons",
+        "country": "Belgium",
+        "period": "1960-1965"
+      }
+    ],
+    "skills": [
+      "Liturgie",
+      "Pâlétologie",
+      "Administration paroissiale",
+      "Travail avec les jeunes"
+    ]
+  },
+  "professional_life": {
+    "employment_status": "actif jusqu'au 31 août 1999, puis retraité",
+    "current_employer": {
+      "name": "Paroisse Saint-Rémy",
+      "industry": "Vie paroissiale",
+      "location": "Mons"
+    },
+    "job_title": "Curé de paroisse (retraité)",
+    "job_description": "Encadrement des activités paroissiales, soutien aux familles, direction des enfants et jeunes, conseil aux malades.",
+    "start_date": "1965-09-01",
+    "work_schedule": "Temps partiel, le mardi et jeudi matin",
+    "salary": {
+      "amount": 0,
+      "currency": "EUR",
+      "period": "1999-2003"
+    },
+    "colleagues": [],
+    "career_history": [
+      {
+        "job_title": "Curé de paroisse",
+        "start_date": "1965-09-01",
+        "end_date": "1999-08-31",
+        "employer": "Paroisse Saint-Rémy"
+      }
+    ],
+    "professional_habits": [
+      "Visites aux malades",
+      "Conseil pastoral",
+      "Préparation des messes"
+    ]
+  },
+  "financial_situation": {
+    "economic_level": "modeste",
+    "income_sources": [
+      "Pension de retraite"
+    ],
+    "bank_accounts": [
+      "Caisse d'Épargne"
+    ],
+    "loans": [],
+    "mortgage": {
+      "amount": 0,
+      "currency": "EUR",
+      "monthly_payment": "0"
+    },
+    "savings": 3000,
+    "monthly_expenses": [
+      "Loyer",
+      "Électricité",
+      "Eau",
+      "Téléphone",
+      "Abonnements"
+    ],
+    "financial_habits": "Épargne régulière, limitation des dépenses superflus."
+  },
+  "health": {
+    "general_condition": "bon",
+    "medical_history": [
+      "Fracture du col du fémur à l'âge de 45 ans (1990)"
+    ],
+    "chronic_conditions": [],
+    "allergies": [],
+    "medications": [],
+    "medical_contacts": [
+      "Dr. Lambert",
+      "Infirmière paroissiale"
+    ],
+    "vaccinations": [
+      "Vaccination antitétanique",
+      "Vaccination grippe (1998)"
+    ],
+    "medical_habits": [
+      "Visites médicales régulières",
+      "Pratique de la prière"
+    ]
+  },
+  "lifestyle": {
+    "daily_routine": [
+      "Lever à 7h00",
+      "Petit-déjeuner",
+      "Messe/le travail pastoral",
+      "Repas du midi",
+      "Visites",
+      "Dîner",
+      "Lecture le soir"
+    ],
+    "weekly_routine": [
+      "Dimanche : Messe et bénédiction",
+      "Mercredi : Cité du village",
+      "Vendredi : Visite aux malades"
+    ],
+    "food_preferences": [
+      "Pain au chocolat",
+      "Pot-au-feu",
+      "Gruches",
+      "Chocolat noir"
+    ],
+    "smoking": "nul",
+    "alcohol_consumption": "rarement",
+    "sports": [
+      "Marche",
+      "Pétanque (occasionnel)"
+    ],
+    "transportation": "Marche ou vélo",
+    "shopping_habits": [
+      "Courses au marché",
+      "Achat de livres"
+    ],
+    "household_habits": [
+      "Préparation des repas",
+      "Entretien de la maison"
+    ]
+  },
+  "interests": {
+    "hobbies": [
+      "Lecture",
+      "Jardinage",
+      "Pâturage",
+      "Chasse (occasionnel)"
+    ],
+    "sports": [
+      "Pétanque",
+      "Marche"
+    ],
+    "music": [
+      "Choral",
+      "Variété française",
+      "Jazz"
+    ],
+    "movies": [
+      "Films de société",
+      "Documentaires"
+    ],
+    "books": [
+      "Livres de spiritualité",
+      "Presse locale"
+    ],
+    "television": [
+      "Canal Belgique",
+      "RTBF Belgique"
+    ],
+    "games": [
+      "Jeu de société (dames)",
+      "Pétanque"
+    ],
+    "technology": [
+      "Ordinateur personnel Intel 80486",
+      "Modem 56 Kbps",
+      "Windows 95"
+    ],
+    "other_interests": [
+      "Gestion de la paroisse",
+      "Bénévolat"
+    ]
+  },
+  "travel": {
+    "travel_habits": "Peu de voyages, principalement vers la région",
+    "favorite_destinations": [
+      "Bruxelles",
+      "Liège",
+      "Paris"
+    ],
+    "past_trips": [
+      "Visite à Bruxelles (1997)",
+      "Excursion à Liège (2000)"
+    ],
+    "planned_trips": [],
+    "travel_companions": [
+      "Paroissiens",
+      "Famille"
+    ]
+  },
+  "administrative_life": {
+    "bank": [
+      "Caisse d'Épargne"
+    ],
+    "insurance": [
+      "Assurance invalidité",
+      "Assurance décès"
+    ],
+    "telephone_provider": "Belgacom",
+    "internet_provider": "Belgacom",
+    "subscriptions": [
+      "Abonnement téléphonique",
+      "Abonnement Internet"
+    ],
+    "vehicles": [],
+    "official_documents": [
+      "Carte d'identité",
+      "Acte de naissance",
+      "Certificat de baptême"
+    ],
+    "administrative_contacts": [
+      "Mairie de Mons",
+      "Paroisse Saint-Rémy"
+    ]
+  },
+  "digital_profile": {
+    "computer_owner": true,
+    "computer_usage": [
+      "Traitement de textes (WordPad)",
+      "Calculs simples",
+      "Navigation web via modem",
+      "Utilisation d'Internet Explorer",
+      "Lecture de courriers électroniques"
+    ],
+    "computer_skill_level": "intermédiaire",
+    "typing_skill": "intermédiaire",
+    "internet_usage": "Connexion via modem 56 Kbps, principalement pour courrier électronique et pages web lentes",
+    "email_usage": "Utilisation de courrier électronique via le client Outlook Express",
+    "favorite_applications": [
+      "WordPad",
+      "Paint",
+      "Internet Explorer",
+      "Outlook Express",
+      "Carte d'entretien"
+    ],
+    "file_organization": "Dossiers simples sur le disque dur, fichiers par type (Texte, Image, Courrier)",
+    "computer_habits": [
+      "Utilisation quotidienne de Windows 95",
+      "Connexion modem le soir",
+      "Sauvegarde manuelle sur disquette"
+    ],
+    "typical_documents": [
+      "Texte de sermons",
+      "Listes de paroissiens",
+      "Documents administratifs"
+    ],
+    "digital_personality": "Pragmatique, un peu réticent au changement, fidèle aux habitudes",
+    "privacy_habits": "Méfiance envers les ordinateurs non personnels, sauvegarde régulière sur disquette"
+  },
+  "personality_constraints": {
+    "fixed_facts": [
+      "L'homme est un curé de compagne obèse né en 1933.",
+      "c'est un homme engagé dans la vie de sa commune.",
+      "Il est très aimé de ses paroissiens.",
+      "Période cible : 1998-01-01 à 2003-12-31.",
+      "Ordinateur : Intel 80486, fréquence 50 MHz, 16 Mo de RAM, carte vidéo, 512 Ko de mémoire vidéo, OS : Windows 95, Internet par modem 56 Kbps, souris.",
+      "Justifie l'ancienneté de la machine par rapport à la fin de la période."
+    ],
+    "inferred_facts": [
+      "Le pays est la Belgique et la langue est le français (fr-BE).",
+      "Né en 1933, le personnage a 64 ans au 1er janvier 1998 et 65 ans au 1er janvier 1999; il atteint 66 ans le 14 avril 1999.",
+      "La machine Windows 95 est sortie en août 1995; au 31 décembre 2003, elle a environ 8 ans.",
+      "Le processeur Intel 80486 est plus ancien d'environ 14 ans au 31 décembre 2003 (1989)."
+    ],
+    "invented_facts": [
+      "Nom du personnage : Antoine Delacroix (inventé).",
+      "Date de naissance : 14 avril 1933 (inventée, car seule l'année est fournie).",
+      "Parents : Jean-Baptiste Delacroix et Marie-Rose Peeters (inventés).",
+      "Formation : Collège Saint-Rémy et collège communal, puis école de candidature diocésaine (inventée).",
+      "Profession : curé de paroisse (inventé, pour rendre cohérent le terme 'curé').",
+      "Affection à la paroisse Saint-Rémy à Mons (inventée).",
+      "Retraite en 1999 (inventée, cohérente avec l'âge de 66 ans en 1999).",
+      "Caractéristiques physiques : taille 185 cm, poids 102 kg, chevelure rasée, yeux bleus (inventées).",
+      "Traits de personnalité, habitudes, croyances, loisirs (inventés).",
+      "Relation avec un ami (P_INV_003) et un voisin (P_INV_004) (inventées).",
+      "Historique de l'ordinateur avec caractéristiques et ancienneté justifiée (inventé).",
+      "Détails de résidence, éducation, finances, santé, loisirs, administration (inventés)."
+    ],
+    "unknown_facts": [],
+    "contradictions": [
+      "Le terme 'curé de compagne' est ambigu ; le profil le traite comme 'curé de paroisse'."
+    ]
+  }
+}
