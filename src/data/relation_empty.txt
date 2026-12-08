@@ -206,6 +206,8 @@ TOPIC_CATEGORIES = {
 
 TOPICS = set().union(*TOPIC_CATEGORIES.values())          # 62 thèmes
 
+
+qualifiers : 
 LINK_REGISTRY = {
     # code: label, description, qualifiers, catégories de documents, écart d'âge (année de naissance du contact - celle du propriétaire), nom de famille partagé
     "FATHER":   {"label": "père", "desc": "père de la personne principale",
@@ -294,6 +296,5 @@ MACHINE_ROLES = {
     "SHARED_USER":      "utilise aussi la machine du propriétaire",
     "BACKUP_HOLDER":    "garde une copie des sauvegardes ou des documents importants",
 }
-
 
 
