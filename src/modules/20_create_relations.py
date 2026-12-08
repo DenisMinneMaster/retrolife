@@ -9,7 +9,7 @@ from person_life import *
 class CreateRelations(AppBaseModule):
     DEFAULT_DESCRIPTION = "Creating main computer owner"
     MODULE_ORDER = 20
-    MODULE_ENABLED = False
+    MODULE_ENABLED = True
     REQUEST_FILE = "relation_request.txt"
     EMPTY_TEMPLATE = "relation_empty.txt"
     REQUEST_TYPE = "codegenerator"
@@ -28,6 +28,11 @@ class CreateRelations(AppBaseModule):
         slots = get_slots(main_person_dict)
         batches = group_slots(slots, max_batch=8)
         print(batches)
+        for batch in batches:
+            print(batch)
+            for slot in batch["slots"]:
+                print(slot)
+
         main_person_description = main_person.get_description(level = DescriptionLevel.STANDARD)
         request_text = self._app_project.get_data_file(self.REQUEST_FILE)
         if ( request_text == None ):

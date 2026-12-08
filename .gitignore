@@ -23,3 +23,10 @@ src/config.ini
 .vscode/
 .idea/
 
+#projets
+project
+!project/fathertest/
+!project/fathertest/**
+!project/sample/
+!project/sample/**
+
