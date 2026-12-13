@@ -1,0 +1,12 @@
+LINK_CODE = {
+    "père": "FATHER",
+    "mère": "MOTHER",
+    "médecin": "HEALTH_PROFESSIONAL",
+    "ami": "FRIEND",
+    "voisin": "NEIGHBOR",
+    "collègue": "COLLEAGUE",
+    "client": "CLIENT_OR_PROVIDER",
+    "paroissien": "ACQUAINTANCE",
+    "connaissance": "ACQUAINTANCE",
+    "inconnu": "ACQUAINTANCE",   # repli pour les IDs sans lien principal
+}

@@ -5,6 +5,7 @@
     "ram_mb": 16,
     "video": { "standard": "SVGA", "vram": "512k" },
     "sound": { "card": "Sound Blaster 16" },
+    "hdd": { "drive_c": "800mb" },
     "os": { "name": "Windows 95" },
     "internet": { "enabled": true, "connection_type": "modem", "speed_kbps": 56 },
     "mouse": true

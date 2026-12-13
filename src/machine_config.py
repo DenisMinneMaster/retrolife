@@ -13,6 +13,9 @@ class MachineConfigError(Exception):
 
 class MachineConfig:
     SUPPORTED_VERSIONS = {"1.0"}
+    # Unités -> Ko
+    _SIZE_FACTORS_KB = {"k": 1, "m": 1024, "g": 1024**2, "t": 1024**3}
+    _DRIVE_KEY = re.compile(r"drive_([a-z])")
 
     def __init__(self, data: dict | None = None, path: str | Path | None = None):
         self.data: dict = data if data is not None else {}
@@ -90,6 +93,25 @@ class MachineConfig:
             if isinstance(internet, dict) and not isinstance(internet.get("enabled"), bool):
                 errors.append("target_machine.internet.enabled doit être un booléen")
 
+            hdd = machine.get("hdd")
+            if hdd is not None:
+                if not isinstance(hdd, dict):
+                    errors.append("target_machine.hdd doit être un objet (drive_c, drive_d...)")
+                else:
+                    seen: set[str] = set()
+                    for key, raw in hdd.items():
+                        if key.startswith("_"):  # commentaire
+                            continue
+                        m = self._DRIVE_KEY.fullmatch(key)
+                        if not m:
+                            errors.append(f"target_machine.hdd.{key} : clé invalide (attendu drive_c, drive_d...)")
+                            continue
+                        seen.add(m.group(1))
+                        if self._parse_size_kb(raw, "m") is None:
+                            errors.append(f"target_machine.hdd.{key} : taille invalide ({raw!r})")
+                    if not seen:
+                        errors.append("target_machine.hdd doit contenir au moins un lecteur (drive_c...)")
+
         period = d.get("usage_period")
         if not isinstance(period, dict):
             errors.append("usage_period manquant ou invalide")
@@ -135,19 +157,25 @@ class MachineConfig:
         # Vidéo
         video = m.get("video", {})
         if video:
-            video_desc = video.get("model")
+            video_desc = video.get("model") or video.get("standard")
             if self.vram_kb is not None:
-                video_desc = (
-                    f"{video_desc or 'Carte vidéo'}, "
-                    f"{self.vram_kb:g} Ko de mémoire vidéo"
-                )
+                video_desc = f"{video_desc or 'Carte vidéo'}, {self.vram_kb:g} Ko de mémoire vidéo"
             if video_desc:
                 parts.append(video_desc)
 
         # Son
         sound = m.get("sound", {})
-        if sound.get("model"):
-            parts.append(f"carte son {sound['model']}")
+        sound_name = sound.get("model") or sound.get("card")
+        if sound_name:
+            parts.append(f"carte son {sound_name}")
+
+        # Disques durs
+        drives = self.drives_mb
+        if drives:
+            label = "disque dur" if len(drives) == 1 else "disques durs"
+            listing = ", ".join(f"{letter}: {self._format_size_mb(mb)}" for letter, mb in drives.items())
+            parts.append(f"{label} {listing}")
+
 
         # Système d'exploitation
         os_info = m.get("os", {})
@@ -170,6 +198,28 @@ class MachineConfig:
             parts.append("sans souris")
 
         return ", ".join(parts) + "."
+
+    # ------------------------------------------------------------------
+    # Tailles (Ko / Mo)
+    # ------------------------------------------------------------------
+    @classmethod
+    def _parse_size_kb(cls, raw: Any, default_unit: str = "k") -> float | None:
+        """Convertit '512k', '800mb', '2 Go', 512... en Ko.
+        Sans unité, `default_unit` s'applique ('k' pour la VRAM, 'm' pour les disques)."""
+        if raw is None or isinstance(raw, bool):
+            return None
+        if isinstance(raw, (int, float)):
+            return float(raw) * cls._SIZE_FACTORS_KB[default_unit]
+        m = re.fullmatch(r"\s*(\d+(?:[.,]\d+)?)\s*(?:([kmgt])[ob]?)?\s*", str(raw).lower())
+        if not m:
+            return None
+        value = float(m.group(1).replace(",", "."))
+        return value * cls._SIZE_FACTORS_KB[m.group(2) or default_unit]
+
+    @staticmethod
+    def _format_size_mb(mb: float) -> str:
+        return f"{mb / 1024:g} Go" if mb >= 1024 else f"{mb:g} Mo"
+    
     # ------------------------------------------------------------------
     # Accès aux données
     # ------------------------------------------------------------------
@@ -246,17 +296,26 @@ class MachineConfig:
 
     @property
     def vram_kb(self) -> float | None:
-        """Convertit '512k', '1m', '2 mo', 512... en Ko."""
-        raw = self.get("target_machine.video.vram")
-        if raw is None:
-            return None
-        if isinstance(raw, (int, float)):
-            return float(raw)
-        m = re.fullmatch(r"\s*([\d.,]+)\s*([kmg]?)[o b]*\s*", str(raw).lower())
-        if not m:
-            return None
-        value = float(m.group(1).replace(",", "."))
-        return value * {"": 1, "k": 1, "m": 1024, "g": 1024 * 1024}[m.group(2)]
+        return self._parse_size_kb(self.get("target_machine.video.vram"), "k")
+
+    @property
+    def drives_mb(self) -> dict[str, float]:
+        """{'C': 800.0, 'D': 2048.0, ...} trié par lettre (valeurs invalides ignorées)."""
+        hdd = self.machine.get("hdd")
+        if not isinstance(hdd, dict):
+            return {}
+        result: dict[str, float] = {}
+        for key, raw in hdd.items():
+            m = self._DRIVE_KEY.fullmatch(key)
+            kb = self._parse_size_kb(raw, "m")
+            if m and kb is not None:
+                result[m.group(1).upper()] = kb / 1024
+        return dict(sorted(result.items()))
+
+    @property
+    def hdd_total_mb(self) -> float | None:
+        drives = self.drives_mb
+        return sum(drives.values()) if drives else None
 
     @staticmethod
     def _to_number(value: Any) -> float | None:

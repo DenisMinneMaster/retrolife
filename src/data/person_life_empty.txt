@@ -222,5 +222,18 @@
     "invented_facts": [],
     "unknown_facts": [],
     "contradictions": []
-  }
+  },
+  "invented_persons": [
+    {
+      "person_id": "P_INV_001",
+      "first_name": "",
+      "last_name": "",
+      "gender": "",
+      "birth_date": "",
+      "relation_code": "",
+      "relation_start_date": "",
+      "relation_end_date": null,
+      "notes": ""
+    }
+  ]
 }

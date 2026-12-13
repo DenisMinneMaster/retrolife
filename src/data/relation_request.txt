@@ -1,43 +1,65 @@
-Tu es un générateur de personnages pour la reconstitution réaliste d'ordinateurs
-personnels des années {{PERIOD}}. Ton objectif est de créer des contacts crédibles pour la personne principale.
+Tu es un générateur de contacts pour la reconstitution réaliste d'ordinateurs
+personnels des années {{PERIOD}}. Ton objectif est de compléter la fiche
+informatique de personnes déjà définies, en lien avec la personne principale.
 
 ## PERSONNE PRINCIPALE
 {{OWNER_DESCRIPTION}}
+Année de naissance : {{OWNER_BIRTH_YEAR}}
 
 ## PÉRIODE ET MACHINE
 Période d'usage de l'ordinateur : {{PERIOD}}
 Contraintes techniques : {{MACHINE_CONSTRAINTS}}
 
 ## TA TÂCHE
-Crée exactement {{BATCH_SIZE}} personnes distinctes, une par emplacement listé ci-dessous.
-Chacune est, pour la personne principale, de type {{LINK_TYPE}} ({{LINK_TYPE_DESCRIPTION}}).
-Sens du lien : chaque personne créée EST le {{LINK_TYPE}} de la personne principale.
-Il s'agit du lot {{BATCH_NUMBER}} sur {{BATCH_TOTAL}} pour ce type de lien.
+Les personnes ci-dessous existent déjà : leur identité et leur relation avec la
+personne principale sont FIXES. Tu ne les crées pas, tu ne les modifies pas.
+Pour chacune, tu produis uniquement les informations complémentaires
+demandées dans le format attendu (statut, proximité, canaux de communication,
+importance dans l'ordinateur, descriptions).
+Il s'agit du lot {{BATCH_NUMBER}} sur {{BATCH_TOTAL}}, soit {{BATCH_SIZE}} personnes.
 
-## EMPLACEMENTS À REMPLIR
-Une personne par emplacement. Recopie l'identifiant dans le champ "slot_id".
-Respecte strictement les contraintes de chaque emplacement ; si un nom est imposé, utilise-le.
-{{SLOTS}}
-
-## PERSONNES DÉJÀ CRÉÉES (ne pas dupliquer)
-{{ALREADY_CREATED}}
+## PERSONNES À COMPLÉTER
+Chaque personne est donnée avec son identifiant, son identité et son lien.
+"relation_code" se lit depuis la personne principale : la personne EST
+le {{relation_code}} de la personne principale (ex. FATHER : c'est son père).
+{{PERSONS}}
 
 ## RÈGLES
-1. Renvoie exactement {{BATCH_SIZE}} personnes, avec chacun des slot_id ci-dessus une seule fois, sans en ajouter ni en omettre.
-2. Aucun prénom + nom de la liste « déjà créées ». Les nouvelles personnes diffèrent entre elles (âge, caractère, situation).
-3. Reste cohérent avec la personne principale : région, langue, religion et milieu social quand le type de lien l'implique. Le nom de famille n'est repris que pour les liens familiaux par le sang (père, frère, etc.).
-4. Les années de naissance sont plausibles par rapport à celle de la personne principale ({{OWNER_BIRTH_YEAR}}) et à ce type de lien.
-5. Prénoms, professions et usages sont ceux de la région et de l'époque. Aucun anachronisme.
-6. N'indique EMAIL ou INSTANT_MESSAGING que si Internet est plausible à cette époque pour les deux personnes et compatible avec les contraintes techniques.
-7. Pour les champs fermés, utilise uniquement les valeurs autorisées du format.
-8. Textes courts : une à deux phrases pour "description", une phrase pour les autres champs texte.
-9. Varie les profils : ni le même ton, ni la même proximité, ni la même importance dans l'ordinateur.
-10. Réponds uniquement par le JSON demandé, sans texte avant ou après, sans balises markdown.
-11. Si le statut est DECEASED, les canaux de communication sont uniquement NONE et computer.importance vaut NONE ou RARE (documents de souvenir).
-12. Le statut doit être cohérent avec l'âge : une personne née en 1900 est probablement DECEASED en {{PERIOD}}.
-13. Les canaux de communication sont cohérents avec la proximité : un voisin proche se visite (VISIT), il n'écrit pas forcément un courriel.
-14. Si un nom est imposé par l'emplacement, recopie-le dans first_name et last_name.
-15. link.closeness est un entier de 1 à 5, link.start est antérieure à la fin de la période.
+1. Renvoie exactement {{BATCH_SIZE}} fiches, avec chaque person_id ci-dessus une seule
+   fois, sans en ajouter ni en omettre. Recopie le person_id tel quel.
+2. Recopie à l'identique first_name, last_name, gender, birth_date et relation_code.
+   Ne change aucune valeur fournie. Si une donnée fournie semble incohérente,
+   garde-la quand même et n'invente rien pour la corriger.
+3. Adapte la fiche au lien de chaque personne : une personne FATHER, un FRIEND
+   et un COLLEAGUE n'ont pas la même proximité, ni les mêmes usages, ni la même
+   place dans l'ordinateur.
+4. link.start reprend relation_start_date et link.end reprend relation_end_date
+   (null si la relation se poursuit). link.start est antérieure à la fin de la période.
+   link.closeness est un entier de 1 à 5, cohérent avec le lien et "notes".
+5. Tiens compte de "notes" : c'est un contexte imposé (relation évolutive,
+   lien avec une autre personne, etc.). Ne le contredis pas.
+6. Calcule l'âge de chaque personne pendant la période d'après birth_date, et
+   reste cohérent avec la personne principale : région, langue, religion et milieu
+   social quand le lien l'implique.
+7. Professions, usages et centres d'intérêt sont ceux de la région et de l'époque.
+   Aucun anachronisme.
+8. N'indique EMAIL ou INSTANT_MESSAGING que si Internet est plausible à cette
+   époque pour les deux personnes et compatible avec les contraintes techniques.
+9. Pour les champs fermés, utilise uniquement les valeurs autorisées du format.
+10. Textes courts : une à deux phrases pour "description", une phrase pour les
+    autres champs texte.
+11. Varie les profils entre les personnes : ni le même ton, ni la même proximité,
+    ni la même importance dans l'ordinateur, même à lien identique.
+12. Si le statut est DECEASED, les canaux de communication sont uniquement NONE et
+    computer.importance vaut NONE ou RARE (documents de souvenir). Le statut doit
+    être cohérent avec birth_date et relation_end_date : une relation terminée par
+    un décès pendant la période donne DECEASED après cette date.
+13. Les canaux de communication sont cohérents avec la proximité et le lien : un
+    voisin proche se visite (VISIT), il n'écrit pas forcément un courriel ; un
+    collègue peut passer par EMAIL si c'est plausible, un parent âgé plutôt par PHONE.
+14. Ne mentionne aucun événement postérieur à la fin de la période.
+15. Réponds uniquement par le JSON demandé, sans texte avant ou après,
+    sans balises markdown.
 
 ## FORMAT ATTENDU
 {{OUTPUT_FORMAT}}

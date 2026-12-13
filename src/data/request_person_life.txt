@@ -100,6 +100,82 @@ IDENTIFIANTS ET RELATIONS
 - Pour les nouvelles personnes inventées (parents, conjoint, amis, collègues), crée-les avec des identifiants conformes au format imposé par le schéma ou par les consignes spécifiques. Si aucun format n'est défini, utilise un format simple et cohérent (ex. : P_INV_001, P_INV_002).
 - Toutes les relations utilisent les person_id.
 
+PERSONNES INVENTÉES : IDENTIFIANTS SEULS + BLOC DÉDIÉ
+
+Chaque personne inventée reçoit un identifiant P_INV_XXX (trois chiffres,
+numérotation continue depuis P_INV_001, sans trou ni doublon).
+
+1. Dans le profil : identifiants seuls
+
+Dans toutes les rubriques du profil, une personne inventée est désignée
+UNIQUEMENT par son identifiant, sous forme de chaîne, jamais par un objet
+ni par un nom. Cela concerne :
+origins.parents.father_id, origins.parents.mother_id, origins.siblings,
+family.spouse_id, family.children, relationships.current_relationship,
+relationships.romantic_history, relationships.previous_relationships,
+social_circle.friends, social_circle.colleagues, social_circle.neighbors,
+social_circle.acquaintances, professional_life.colleagues,
+residence.household_members, health.medical_contacts,
+administrative_life.administrative_contacts, travel.travel_companions.
+
+Exemples :
+"father_id": "P_INV_001"
+"siblings": ["P_INV_003", "P_INV_004"]
+"friends": ["P_INV_010"]
+
+Dans les textes libres, écris toujours le prénom suivi de l'identifiant
+entre parenthèses : "Marcel (P_INV_001)".
+N'écris jamais le nom d'une personne inventée sans son identifiant.
+
+2. Dans "invented_persons" : description complète
+
+Chaque personne inventée est décrite UNE SEULE FOIS dans la rubrique
+"invented_persons", sous forme d'un objet de cette forme exacte :
+
+{
+  "person_id": "P_INV_001",
+  "first_name": "",
+  "last_name": "",
+  "gender": "",
+  "birth_date": "",
+  "relation_code": "",
+  "relation_start_date": "",
+  "relation_end_date": null,
+  "notes": ""
+}
+
+Règles :
+- relation_code : EXACTEMENT un code de la liste fournie ({{RELATION_CODES}}),
+  vu depuis le personnage principal (FATHER = la personne est le père de
+  PERSON_001). Si aucun code ne convient : OTHER. N'invente jamais de code.
+- Chaque P_INV_XXX utilisé n'importe où dans le profil figure exactement une
+  fois dans "invented_persons". Aucun identifiant inutilisé n'y figure.
+- Ne liste pas les personnes de la base de travail (elles gardent leur
+  identifiant d'origine, par exemple PERSON_001).
+- Toute personne mentionnée par son nom dans un texte libre doit avoir un
+  P_INV_XXX, figurer dans "invented_persons" et dans la liste de rubrique
+  qui correspond à sa relation.
+- Une personne liée à une autre personne inventée (la mère d'un ami) va dans
+  social_circle.acquaintances avec le code OTHER, et "notes" précise le lien.
+- Si la relation évolue (collègue devenu ami), choisis le code le plus
+  significatif pendant la période et décris l'évolution dans "notes".
+- Un ex-conjoint garde le code SPOUSE, avec une relation_end_date.
+- relation_start_date / relation_end_date : début et fin du lien avec le
+  personnage principal ; relation_end_date vaut null si le lien se poursuit
+  à la fin de la période. Dates au format AAAA-MM-JJ (ou AAAA-MM, AAAA si
+  seule la précision est connue).
+- Nom, prénom, sexe et date de naissance sont uniques et identiques partout
+  où la personne est évoquée.
+- Les dates respectent la période cible ; rien après {{PERIOD_END}}.
+
+INTERDIT (incorrect) :
+"father_id": {"person_id": "P_INV_001", "first_name": "Marcel", ...}
+"siblings": [{"person_id": "P_INV_003", "first_name": "Anne", ...}, {"person_id": "P_INV_004", "first_name": "Julien", ...}]
+
+CORRECT :
+"father_id": "P_INV_001"
+"siblings": ["P_INV_003", "P_INV_004"]
+
 STRUCTURE DE SORTIE
 
 Respecte exactement le schéma JSON PersonLife fourni. Toutes les rubriques doivent être présentes et remplies :

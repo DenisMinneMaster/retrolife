@@ -1,0 +1,755 @@
+{
+  "metadata": {
+    "project_id": "RETROLIFE_0001",
+    "schema_version": "1.0",
+    "generation_date": "2003-12-31",
+    "source_file": "socle_retrolife_cure_1933",
+    "language": "fr-BE",
+    "country": "BE",
+    "generation_status": "draft"
+  },
+  "identity": {
+    "person_id": "PERSON_001",
+    "first_name": "Antoine",
+    "middle_names": [],
+    "last_name": "Dubois",
+    "nickname": "",
+    "gender": "M",
+    "birth": {
+      "date": "1933-06-18",
+      "place": "Tellin",
+      "country": "Belgique"
+    },
+    "nationality": [
+      "Belge"
+    ],
+    "marital_status": "Célibataire (prêtre catholique, vœu de célibat)",
+    "profile_summary": "Curé de campagne obèse, né en 1933, engagé dans la vie de sa commune et très aimé de ses paroissiens. Prêtre catholique en activité dans le diocèse de Namur durant la période 1998-2003.",
+    "occupation_title": "Curé de la paroisse Saint-Martin de Tellin"
+  },
+  "physical": {
+    "sex": "M",
+    "height_cm": 172,
+    "weight_kg": 115,
+    "body_type": "Obèse",
+    "hair": {
+      "color": "Blanc",
+      "style": "Court, clérical",
+      "description": "Cheveux rares, peigné sur le côté"
+    },
+    "eyes": {
+      "color": "Bleus"
+    },
+    "skin": "Blanche, teint hâlé par les promenades",
+    "distinctive_features": [
+      "embonpoint prononcé",
+      "bague de prêtre",
+      "lunettes à monture fine"
+    ],
+    "clothing_style": "Soutane noire simple, col romain, chaussures noires cirées, cardigan en laine en hiver"
+  },
+  "origins": {
+    "birthplace": "Tellin",
+    "birth_country": "Belgique",
+    "family_background": "Famille modeste d'agriculteurs de la région de Tellin, catholique pratiquante.",
+    "social_background": "Milieu rural wallon, classe ouvrière agricole.",
+    "childhood": "Enfance marquée par la Seconde Guerre mondiale et l'occupation, vie à la ferme, catéchisme et école du village.",
+    "parents": {
+      "father_id": "P_INV_001",
+      "mother_id": "P_INV_002"
+    },
+    "siblings": [
+      "P_INV_003",
+      "P_INV_004"
+    ]
+  },
+  "personality": {
+    "character": "Chaleureux, dévoué, quelque peu entêté, profondément attaché à sa paroisse.",
+    "temperament": "Placide, mais capable de fermeté lorsque les valeurs de la communauté sont en jeu.",
+    "positive_traits": [
+      "empathie",
+      "générosité",
+      "patience",
+      "fidélité"
+    ],
+    "negative_traits": [
+      "gourmandise",
+      "difficulté à déléguer",
+      "réticence au changement technologique"
+    ],
+    "strengths": [
+      "écoute des paroissiens",
+      "organisation des événements communautaires",
+      "discours accessible"
+    ],
+    "weaknesses": [
+      "santé fragile liée au surpoids",
+      "isolement affectif par choix de vie",
+      "maîtrise limitée de l'informatique"
+    ],
+    "fears": [
+      "décevoir ses paroissiens",
+      "perdre l'autonomie à cause de sa santé",
+      "abandon de l'église du village"
+    ],
+    "ambitions": [
+      "rénover le toit de l'église",
+      "maintenir le catéchisme pour les enfants",
+      "écrire ses mémoires de curé de campagne"
+    ],
+    "values": [
+      "charité",
+      "solidarité",
+      "humilité",
+      "respect des traditions"
+    ],
+    "social_behavior": "Accueillant, visite régulièrement les paroissiens chez eux, participe aux fêtes du village.",
+    "habits": [
+      "petit-déjeuner copieux",
+      "promenade après le repas de midi",
+      "lecture du journal le soir"
+    ],
+    "daily_routine": "Lever à 7h00, prière du bréviaire, messe à 8h30, visites aux malades l'après-midi, bureau et correspondance sur ordinateur en fin de journée, dîner léger, télévision ou lecture avant le coucher."
+  },
+  "beliefs": {
+    "religion": "Catholicisme romain",
+    "religious_practice": "Pratiquant assidu, célèbre la messe quotidienne, observe le jeûne et les temps liturgiques.",
+    "political_orientation": "Centre-droit chrétien, proche des valeurs du Parti Social-Chrétien sans militantisme actif.",
+    "personal_values": [
+      "charité",
+      "service communautaire",
+      "respect de la vie",
+      "prudence"
+    ],
+    "worldview": "Le monde change, mais l'Évangile reste un ancrage ; le rôle du prêtre est d'être présent auprès des gens, surtout les plus humbles."
+  },
+  "languages": {
+    "native_language": "Français",
+    "spoken_languages": [
+      "Français"
+    ]
+  },
+  "residence": {
+    "current_address": {
+      "street": "Rue de l'Église",
+      "number": "12",
+      "postal_code": "6927",
+      "city": "Tellin",
+      "region": "Région wallonne",
+      "country": "Belgique"
+    },
+    "housing_type": "Presbytère (maison de cure)",
+    "ownership": "Logement de fonction mis à disposition par le diocèse",
+    "description": "Maison de pierre traditionnelle avec jardinet, bureau donnant sur la rue, chambre à l'étage, salon où sont reçus les paroissiens.",
+    "household_members": [],
+    "rooms": [
+      "salon",
+      "salle à manger",
+      "bureau",
+      "chambre",
+      "cuisine",
+      "salle de bains",
+      "cave",
+      "grenier"
+    ],
+    "neighborhood": "Centre du village, à deux pas de l'église Saint-Martin et de l'école communale.",
+    "previous_residences": [
+      {
+        "street": "Rue du Village",
+        "number": "45",
+        "postal_code": "5580",
+        "city": "Rochefort",
+        "region": "Région wallonne",
+        "country": "Belgique",
+        "period": "1962-1975",
+        "role": "Vicaire"
+      },
+      {
+        "street": "Place de l'Église",
+        "number": "8",
+        "postal_code": "6800",
+        "city": "Libramont",
+        "region": "Région wallonne",
+        "country": "Belgique",
+        "period": "1976-1990",
+        "role": "Curé"
+      }
+    ]
+  },
+  "family": {
+    "spouse_id": null,
+    "children": [],
+    "family_relationships": "Célibataire par vœu sacerdotal ; entretient des liens réguliers avec sa sœur Claire (P_INV_003) et son frère Antoine (P_INV_004), ainsi qu'avec sa mère Marthe (P_INV_002) décédée en 2001.",
+    "family_habits": [
+      "repas dominical avec sa sœur quand elle vient du village voisin",
+      "visite à la tombe de ses parents le jour de la Toussaint"
+    ],
+    "important_family_dates": [
+      {
+        "date": "1988-08-20",
+        "event": "Décès de son père Lucien (P_INV_001)"
+      },
+      {
+        "date": "2001-03-14",
+        "event": "Décès de sa mère Marthe (P_INV_002)"
+      }
+    ]
+  },
+  "relationships": {
+    "romantic_history": [],
+    "current_relationship": null,
+    "relationship_quality": "N/A (célibat sacerdotal)",
+    "previous_relationships": []
+  },
+  "social_circle": {
+    "friends": [
+      "P_INV_006",
+      "P_INV_010"
+    ],
+    "colleagues": [
+      "P_INV_007",
+      "P_INV_009"
+    ],
+    "neighbors": [
+      "P_INV_005",
+      "P_INV_008"
+    ],
+    "acquaintances": [
+      "P_INV_011"
+    ],
+    "social_habits": [
+      "apéro du dimanche après la messe",
+      "pétanque avec les hommes du village",
+      "comité des fêtes paroissiales"
+    ]
+  },
+  "education": {
+    "education_level": "Études supérieures ecclésiastiques (séminaire)",
+    "schools": [
+      {
+        "name": "École communale de Tellin",
+        "period": "1939-1945",
+        "level": "Primaire"
+      },
+      {
+        "name": "Séminaire de Namur",
+        "period": "1951-1962",
+        "level": "Théologie et philosophie"
+      }
+    ],
+    "training": [
+      {
+        "name": "Formation pastorale continue",
+        "period": "1998-2003",
+        "organizer": "Diocèse de Namur"
+      }
+    ],
+    "skills": [
+      "prédication",
+      "catéchisme",
+      "écoute pastorale",
+      "administration paroissiale",
+      "traitement de texte basique"
+    ]
+  },
+  "professional_life": {
+    "employment_status": "En activité (ministre du culte)",
+    "current_employer": {
+      "name": "Diocèse de Namur",
+      "industry": "Culte catholique",
+      "location": "Namur, Belgique"
+    },
+    "job_title": "Curé de la paroisse Saint-Martin de Tellin",
+    "job_description": "Célébration des messes, sacrements, catéchisme, visites aux malades, gestion administrative de la paroisse, animation de la vie communautaire du village.",
+    "start_date": "1986-09-01",
+    "work_schedule": "Temps plein, disponibilité selon les besoins paroissiaux, souvent le week-end.",
+    "salary": {
+      "amount": 1200,
+      "currency": "EUR",
+      "period": "mois"
+    },
+    "colleagues": [
+      "P_INV_007"
+    ],
+    "career_history": [
+      {
+        "employer": "Diocèse de Namur",
+        "job_title": "Vicaire de Rochefort",
+        "start_date": "1962-06-15",
+        "end_date": "1975-08-31"
+      },
+      {
+        "employer": "Diocèse de Namur",
+        "job_title": "Curé de Libramont",
+        "start_date": "1976-09-01",
+        "end_date": "1985-08-31"
+      },
+      {
+        "employer": "Diocèse de Namur",
+        "job_title": "Curé de Tellin",
+        "start_date": "1986-09-01",
+        "end_date": null
+      }
+    ],
+    "professional_habits": [
+      "prépare ses homélies le lundi",
+      "note ses rendez-vous dans un agenda papier",
+      "utilise l'ordinateur pour le bulletin paroissial"
+    ]
+  },
+  "financial_situation": {
+    "economic_level": "Modeste",
+    "income_sources": [
+      "traitement diocésain",
+      "quêtes et offrandes",
+      "intérêts d'épargne"
+    ],
+    "bank_accounts": [
+      {
+        "bank": "Fortis Banque",
+        "account_type": "Compte courant",
+        "currency": "EUR",
+        "branch": "Marche-en-Famenne"
+      }
+    ],
+    "loans": [],
+    "mortgage": null,
+    "savings": null,
+    "monthly_expenses": [
+      {
+        "category": "Nourriture",
+        "amount": 300,
+        "currency": "EUR"
+      },
+      {
+        "category": "Électricité et chauffage",
+        "amount": 150,
+        "currency": "EUR"
+      },
+      {
+        "category": "Téléphone",
+        "amount": 80,
+        "currency": "EUR"
+      },
+      {
+        "category": "Assurance voiture",
+        "amount": 60,
+        "currency": "EUR"
+      }
+    ],
+    "financial_habits": "Gère prudemment ses comptes, préfère les paiements en espèces pour les petits montants, utilise son ordinateur pour tenir un budget paroissial simple."
+  },
+  "health": {
+    "general_condition": "Correct, malgré un embonpoint important et une hypertension sous contrôle.",
+    "medical_history": [
+      "grippe saisonnière",
+      "entorse de la cheville (1999)"
+    ],
+    "chronic_conditions": [
+      "hypertension artérielle",
+      "surpoids sévère"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Atenolol",
+        "dosage": "50 mg",
+        "frequency": "1 fois par jour",
+        "reason": "Hypertension"
+      }
+    ],
+    "medical_contacts": [
+      "P_INV_012"
+    ],
+    "vaccinations": [
+      {
+        "vaccine": "Tétanos",
+        "date": "1998-10-01"
+      },
+      {
+        "vaccine": "Grippe",
+        "date": "2000-11-01"
+      },
+      {
+        "vaccine": "Grippe",
+        "date": "2001-11-01"
+      },
+      {
+        "vaccine": "Grippe",
+        "date": "2002-11-01"
+      },
+      {
+        "vaccine": "Grippe",
+        "date": "2003-11-01"
+      }
+    ],
+    "medical_habits": [
+      "consultation annuelle chez le médecin",
+      "tension artérielle prise chez le pharmacien du village"
+    ]
+  },
+  "lifestyle": {
+    "daily_routine": [
+      "Lever à 7h00",
+      "Prière et bréviaire",
+      "Messe à 8h30",
+      "Visites aux malades",
+      "Bureau et correspondance",
+      "Dîner à 19h00",
+      "Lecture ou télévision",
+      "Coucher à 22h30"
+    ],
+    "weekly_routine": [
+      "Lundi : préparation des homélies",
+      "Mardi : catéchisme",
+      "Mercredi : visite aux personnes âgées",
+      "Jeudi : repos et promenade",
+      "Vendredi : chemin de croix",
+      "Samedi : confessions et préparation du week-end",
+      "Dimanche : messes et apéro paroissial"
+    ],
+    "food_preferences": [
+      "cuisine traditionnelle belge",
+      "pot-au-feu",
+      "carbonnades",
+      "gaufres",
+      "fromage de Herve",
+      "légumes du jardin"
+    ],
+    "smoking": "Non-fumeur (ancien fumeur, arrêté en 1975)",
+    "alcohol_consumption": "Modéré, un verre de vin rouge avec le repas, bière locale occasionnelle",
+    "sports": [
+      "marche",
+      "pétanque"
+    ],
+    "transportation": "Voiture personnelle (Peugeot 205 de 1991) et marche à pied",
+    "shopping_habits": [
+      "achats chez le boulanger du village",
+      "marché hebdomadaire de Tellin",
+      "supermarché à Marche-en-Famenne une fois par mois"
+    ],
+    "household_habits": [
+      "ménage fait par Germaine (P_INV_005) deux fois par semaine",
+      "arrosage du jardin potager",
+      "entretien du jardin fleuri devant l'église"
+    ]
+  },
+  "interests": {
+    "hobbies": [
+      "lecture de théologie et d'histoire locale",
+      "jardinage",
+      "écoute d'orgue"
+    ],
+    "sports": [
+      "marche",
+      "pétanque"
+    ],
+    "music": [
+      "orgue classique",
+      "chant grégorien",
+      "chanson française (Brassens, Brel)"
+    ],
+    "movies": [
+      "Le Nom de la Rose",
+      "Les Vacances de Monsieur Hulot"
+    ],
+    "books": [
+      "La Bible",
+      "Vies des saints",
+      "L'Histoire de Tellin",
+      "Georges Simenon"
+    ],
+    "television": [
+      "Journal télévisé RTBF 19h",
+      "Messe télévisée du dimanche",
+      "Théâtre à la télévision"
+    ],
+    "games": [
+      "belote avec les amis du village",
+      "mots croisés"
+    ],
+    "technology": [
+      "traitement de texte sur Windows 95",
+      "courrier électronique par modem 56k"
+    ],
+    "other_interests": [
+      "promenades en forêt de Saint-Hubert",
+      "fêtes de village"
+    ]
+  },
+  "travel": {
+    "travel_habits": "Voyages rares, généralement en groupe paroissial ou familial, préférence pour les pèlerinages et le repos dans les Ardennes.",
+    "favorite_destinations": [
+      "Lourdes",
+      "Roche-en-Ardenne",
+      "Durbuy"
+    ],
+    "past_trips": [
+      {
+        "destination": "Rome, Italie",
+        "period": "1980-10-01 to 1980-10-15",
+        "companions": [
+          "P_INV_006"
+        ]
+      },
+      {
+        "destination": "Lourdes, France",
+        "period": "1995-08-01 to 1995-08-08",
+        "companions": [
+          "P_INV_010"
+        ]
+      },
+      {
+        "destination": "Roche-en-Ardenne, Belgique",
+        "period": "1999-07-15 to 1999-07-22",
+        "companions": [
+          "P_INV_006"
+        ]
+      }
+    ],
+    "planned_trips": [],
+    "travel_companions": [
+      "P_INV_006",
+      "P_INV_010"
+    ]
+  },
+  "administrative_life": {
+    "bank": [
+      {
+        "name": "Fortis Banque",
+        "branch": "Marche-en-Famenne",
+        "account_type": "Courant"
+      }
+    ],
+    "insurance": [
+      {
+        "type": "Responsabilité civile",
+        "provider": "Ethias"
+      },
+      {
+        "type": "Assurance automobile",
+        "provider": "AXA"
+      },
+      {
+        "type": "Mutuelle chrétienne",
+        "provider": "Solidaris"
+      }
+    ],
+    "telephone_provider": "Belgacom",
+    "internet_provider": "Skynet (Belgacom)",
+    "subscriptions": [
+      "Le Soir",
+      "La Libre Belgique",
+      "Croire et Vivre (revue diocésaine)"
+    ],
+    "vehicles": [
+      {
+        "make": "Peugeot",
+        "model": "205",
+        "year": 1991,
+        "license_plate": "DEF-123",
+        "owner": "Antoine Dubois (PERSON_001)"
+      }
+    ],
+    "official_documents": [
+      "Carte d'identité belge",
+      "Passeport belge",
+      "Acte de baptême",
+      "Acte d'ordination sacerdotale",
+      "Permis de conduire B"
+    ],
+    "administrative_contacts": [
+      "P_INV_008"
+    ]
+  },
+  "digital_profile": {
+    "computer_owner": true,
+    "computer_usage": [
+      "traitement de texte",
+      "comptabilité paroissiale",
+      "courrier électronique",
+      "navigation internet occasionnelle"
+    ],
+    "computer_skill_level": "Débutant à intermédiaire",
+    "typing_skill": "Deux doigts, lent",
+    "internet_usage": "Occasionnel (quelques heures par semaine)",
+    "email_usage": "Oui, adresse chez skynet.be consultée via Outlook Express",
+    "favorite_applications": [
+      "Microsoft Word 97",
+      "Microsoft Excel 97",
+      "Outlook Express",
+      "Internet Explorer 5.0"
+    ],
+    "file_organization": "Dossiers par année et par sujet (sermons, comptes, correspondance) sur le disque C:",
+    "computer_habits": [
+      "allume l'ordinateur le soir après le dîner",
+      "fait des sauvegardes sur disquette 3,5 pouces",
+      "n'utilise pas l'ordinateur le dimanche"
+    ],
+    "typical_documents": [
+      "homélies",
+      "bulletin paroissial mensuel",
+      "comptes de la fabrique d'église",
+      "courrier à l'évêché"
+    ],
+    "digital_personality": "Prudent et curieux, voit l'informatique comme un service utile mais reste méfiant des heures passées devant l'écran.",
+    "privacy_habits": "Ne partage pas son mot de passe, n'imprime pas les documents sensibles, conserve les lettres importantes sous format papier."
+  },
+  "personality_constraints": {
+    "fixed_facts": [
+      "Homme, curé de campagne, obèse, né en 1933, engagé dans la vie de sa commune, très aimé de ses paroissiens."
+    ],
+    "inferred_facts": [
+      "Prêtre catholique belge célibataire résidant en presbytère",
+      "Exerce son ministère dans le diocèse de Namur (région wallonne)",
+      "Âgé de 65 à 70 ans durant la période 1998-2003"
+    ],
+    "invented_facts": [
+      "Nom complet : Antoine Dubois, né le 1933-06-18 à Tellin (Belgique) (INVENTED_FACT)",
+      "Ordonné prêtre en 1962, vicaire à Rochefort jusqu'en 1975, curé de Libramont de 1976 à 1985, curé de Tellin depuis 1986 (INVENTED_FACT)",
+      "Père Lucien Dubois (P_INV_001), décédé le 1988-08-20 ; mère Marthe Dubois (P_INV_002), décédée le 2001-03-14 ; sœur Claire (P_INV_003) et frère Antoine (P_INV_004) (INVENTED_FACT)",
+      "Voisine et aide ménagère Germaine Lemaire (P_INV_005) vient deux fois par semaine depuis 1995 (INVENTED_FACT)",
+      "Ami prêtre Henri Meunier (P_INV_006), vicaire Sébastien Leclerc (P_INV_007), bourgmestre André Fontaine (P_INV_008), évêque François Richer (P_INV_009), amie paroissienne Marie-Louise Dupont (P_INV_010), boulanger Jacques Morel (P_INV_011), docteur Paul Lambert (P_INV_012) (INVENTED_FACT)",
+      "Ordinateur personnel : Intel 80486 à 50 MHz, 16 Mo de RAM, SVGA, 512 Ko de mémoire vidéo, carte son Sound Blaster 16, disque dur C: de 800 Mo, OS Windows 95, modem 56 Kbps, souris ; acquis d'occasion vers 1996 et conservé car suffisant pour le traitement de texte, la comptabilité paroissiale et l'email occasionnel (INVENTED_FACT, justifie l'ancienneté de la machine par rapport à la fin de la période en 2003)",
+      "Adresse actuelle : presbytère, Rue de l'Église 12, 6927 Tellin (INVENTED_FACT)",
+      "Hypertension traitée par Atenolol, surpoids sévère sans autre pathologie déclarée (INVENTED_FACT)",
+      "Voiture Peugeot 205 de 1991 (INVENTED_FACT)"
+    ],
+    "unknown_facts": [],
+    "contradictions": []
+  },
+  "invented_persons": [
+    {
+      "person_id": "P_INV_001",
+      "first_name": "Lucien",
+      "last_name": "Dubois",
+      "gender": "M",
+      "birth_date": "1905-04-12",
+      "relation_code": "FATHER",
+      "relation_start_date": "1933-06-18",
+      "relation_end_date": "1988-08-20",
+      "notes": "Père de PERSON_001, agriculteur à Tellin, décédé d'une crise cardiaque."
+    },
+    {
+      "person_id": "P_INV_002",
+      "first_name": "Marthe",
+      "last_name": "Dubois",
+      "gender": "F",
+      "birth_date": "1910-09-23",
+      "relation_code": "MOTHER",
+      "relation_start_date": "1933-06-18",
+      "relation_end_date": "2001-03-14",
+      "notes": "Mère de PERSON_001, décédée d'une pneumonie à l'âge de 90 ans."
+    },
+    {
+      "person_id": "P_INV_003",
+      "first_name": "Claire",
+      "last_name": "Dubois",
+      "gender": "F",
+      "birth_date": "1935-02-10",
+      "relation_code": "SIBLING",
+      "relation_start_date": "1935-02-10",
+      "relation_end_date": null,
+      "notes": "Sœur de PERSON_001, institutrice à la retraite, habite à Rochefort."
+    },
+    {
+      "person_id": "P_INV_004",
+      "first_name": "Antoine",
+      "last_name": "Dubois",
+      "gender": "M",
+      "birth_date": "1938-11-05",
+      "relation_code": "SIBLING",
+      "relation_start_date": "1938-11-05",
+      "relation_end_date": null,
+      "notes": "Frère de PERSON_001, employé de banque à Namur."
+    },
+    {
+      "person_id": "P_INV_005",
+      "first_name": "Germaine",
+      "last_name": "Lemaire",
+      "gender": "F",
+      "birth_date": "1942-07-18",
+      "relation_code": "NEIGHBOR",
+      "relation_start_date": "1995-01-01",
+      "relation_end_date": null,
+      "notes": "Voisine du presbytère, aide ménagère occasionnelle et confidente."
+    },
+    {
+      "person_id": "P_INV_006",
+      "first_name": "Henri",
+      "last_name": "Meunier",
+      "gender": "M",
+      "birth_date": "1930-03-02",
+      "relation_code": "FRIEND",
+      "relation_start_date": "1958-10-01",
+      "relation_end_date": null,
+      "notes": "Ami prêtre depuis le séminaire, curé à Beauraing."
+    },
+    {
+      "person_id": "P_INV_007",
+      "first_name": "Sébastien",
+      "last_name": "Leclerc",
+      "gender": "M",
+      "birth_date": "1968-09-14",
+      "relation_code": "COLLEAGUE",
+      "relation_start_date": "2000-09-01",
+      "relation_end_date": null,
+      "notes": "Vicaire de la paroisse de Tellin depuis septembre 2000."
+    },
+    {
+      "person_id": "P_INV_008",
+      "first_name": "André",
+      "last_name": "Fontaine",
+      "gender": "M",
+      "birth_date": "1946-05-22",
+      "relation_code": "NEIGHBOR",
+      "relation_start_date": "1998-01-01",
+      "relation_end_date": null,
+      "notes": "Bourgmestre de Tellin et voisin du presbytère."
+    },
+    {
+      "person_id": "P_INV_009",
+      "first_name": "François",
+      "last_name": "Richer",
+      "gender": "M",
+      "birth_date": "1938-12-03",
+      "relation_code": "COLLEAGUE",
+      "relation_start_date": "1998-01-01",
+      "relation_end_date": null,
+      "notes": "Évêque de Namur, supérieur hiérarchique de PERSON_001."
+    },
+    {
+      "person_id": "P_INV_010",
+      "first_name": "Marie-Louise",
+      "last_name": "Dupont",
+      "gender": "F",
+      "birth_date": "1932-01-08",
+      "relation_code": "FRIEND",
+      "relation_start_date": "1998-01-01",
+      "relation_end_date": null,
+      "notes": "Paroissienne de Tellin, responsable de la chorale paroissiale."
+    },
+    {
+      "person_id": "P_INV_011",
+      "first_name": "Jacques",
+      "last_name": "Morel",
+      "gender": "M",
+      "birth_date": "1955-08-30",
+      "relation_code": "ACQUAINTANCE",
+      "relation_start_date": "1998-01-01",
+      "relation_end_date": null,
+      "notes": "Boulanger du village, livre le pain au presbytère."
+    },
+    {
+      "person_id": "P_INV_012",
+      "first_name": "Paul",
+      "last_name": "Lambert",
+      "gender": "M",
+      "birth_date": "1950-01-30",
+      "relation_code": "HEALTH_PROFESSIONAL",
+      "relation_start_date": "1990-01-01",
+      "relation_end_date": null,
+      "notes": "Médecin généraliste de Tellin, suit PERSON_001 depuis 1990."
+    }
+  ]
+}
