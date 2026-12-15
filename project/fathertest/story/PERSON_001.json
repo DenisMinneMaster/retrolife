@@ -2,829 +2,618 @@
   "metadata": {
     "project_id": "RETROLIFE_0001",
     "schema_version": "1.0",
-    "generation_date": "2025-06-18",
-    "source_file": "base_travail_cure_wellin.txt",
+    "generation_date": "2003-12-31",
+    "source_file": "socle_retrolife_cure_1933",
     "language": "fr-BE",
     "country": "BE",
     "generation_status": "draft"
   },
   "identity": {
     "person_id": "PERSON_001",
-    "first_name": "André",
-    "middle_names": [
-      "Joseph"
-    ],
-    "last_name": "Lambert",
-    "nickname": "L'Abbé André / Monsieur le Curé",
-    "gender": "Homme",
+    "first_name": "Antoine",
+    "middle_names": [],
+    "last_name": "Dubois",
+    "nickname": "",
+    "gender": "M",
     "birth": {
-      "date": "1933-04-15",
-      "place": "Wellin",
+      "date": "1933-06-18",
+      "place": "Tellin",
       "country": "Belgique"
     },
     "nationality": [
       "Belge"
     ],
-    "marital_status": "Célibataire (vœu de célibat sacerdotal)",
-    "profile_summary": "Curé de la paroisse de Wellin (province de Luxembourg) depuis 1978. Né en 1933, il a 65 ans en 1998. Figure paternelle et autoritaire, très aimé de ses paroissiens pour sa disponibilité, son humour et son ancrage dans la vie rurale. Obèse, il gère un diabète et une hypertension. Peu à l'aise avec l'informatique imposée par le diocèse, il utilise un vieux 486 sous Windows 95 pour taper ses sermons. Engagé localement, il maintient le lien social dans sa commune.",
-    "occupation_title": "Curé (Prêtre titulaire de paroisse)"
+    "marital_status": "Célibataire (prêtre catholique, vœu de célibat)",
+    "profile_summary": "Curé de campagne obèse, né en 1933, engagé dans la vie de sa commune et très aimé de ses paroissiens. Prêtre catholique en activité dans le diocèse de Namur durant la période 1998-2003.",
+    "occupation_title": "Curé de la paroisse Saint-Martin de Tellin"
   },
   "physical": {
-    "sex": "Masculin",
-    "height_cm": 175,
+    "sex": "M",
+    "height_cm": 172,
     "weight_kg": 115,
-    "body_type": "Obèse, massif, forte carrure",
+    "body_type": "Obèse",
     "hair": {
-      "color": "Blanc (anciennement châtain)",
-      "style": "Court, tonsuré légèrement sur le sommet",
-      "description": "Cheveux rares sur le vertex, portés courts selon l'usage ecclésiastique, blancs depuis la cinquantaine."
+      "color": "Blanc",
+      "style": "Court, clérical",
+      "description": "Cheveux rares, peigné sur le côté"
     },
     "eyes": {
-      "color": "Bleu clair"
+      "color": "Bleus"
     },
-    "skin": "Pâle, visage rubicond (joues rouges), mains grosses aux doigts boudinés",
+    "skin": "Blanche, teint hâlé par les promenades",
     "distinctive_features": [
-      "Forte corpulence (obésité grade 2)",
-      "Croix pectorale portée sur la soutane",
-      "Bague épiscopale simple (anneau de prêtre)",
-      "Marche avec une canne en bois depuis 2001 (coxarthrose gauche)",
-      "Voix forte, accent wallon marqué"
+      "embonpoint prononcé",
+      "bague de prêtre",
+      "lunettes à monture fine"
     ],
-    "clothing_style": "Soutane noire quotidienne (tissu lourd, poche latérale), ceinturon noir. Habit ecclésiastique (costume noir, col romain, fascia noire) pour sorties officielles. Chaussures noires orthopédiques lacées. Chapeau clergyman (saturno) porté rarement l'hiver. Lunettes à monture dorée (presbytie + myopie légère)."
+    "clothing_style": "Soutane noire simple, col romain, chaussures noires cirées, cardigan en laine en hiver"
   },
   "origins": {
-    "birthplace": "Wellin",
+    "birthplace": "Tellin",
     "birth_country": "Belgique",
-    "family_background": "Famille paysanne aisée, propriétaires de la ferme 'Le Champ du Bois' (50 ha) à Wellin. Milieu catholique traditionnel, respect de la terre et de l'autorité.",
-    "social_background": "Bourgeoisie rurale wallonne. Valeurs : travail, famille, foi, respect des aînés, solidarité villageoise.",
-    "childhood": "Aîné de quatre enfants. Éducation stricte mais aimante. Servant de messe dès 7 ans. Vocation affirmée à 12 ans. Études primaires à l'école du village (instituteure Mlle Dubois), puis humanités gréco-latines au Petit Séminaire de Rochefort (1945-1952). Grand Séminaire de Namur (1952-1958).",
+    "family_background": "Famille modeste d'agriculteurs de la région de Tellin, catholique pratiquante.",
+    "social_background": "Milieu rural wallon, classe ouvrière agricole.",
+    "childhood": "Enfance marquée par la Seconde Guerre mondiale et l'occupation, vie à la ferme, catéchisme et école du village.",
     "parents": {
       "father_id": "P_INV_001",
       "mother_id": "P_INV_002"
     },
     "siblings": [
       "P_INV_003",
-      "P_INV_004",
-      "P_INV_005"
+      "P_INV_004"
     ]
   },
   "personality": {
-    "character": "Bienveillant, paternel, autoritaire mais juste, bon vivant, pragmatique, attaché aux traditions mais pas obtus.",
-    "temperament": "Sanguin : colère vive mais courte, rire franc, empathie spontanée.",
+    "character": "Chaleureux, dévoué, quelque peu entêté, profondément attaché à sa paroisse.",
+    "temperament": "Placide, mais capable de fermeté lorsque les valeurs de la communauté sont en jeu.",
     "positive_traits": [
-      "Écoute active",
-      "Générosité concrète",
-      "Courage moral",
-      "Humour rustique",
-      "Pragmatisme gestionnaire",
-      "Fidélité en amitiés"
+      "empathie",
+      "générosité",
+      "patience",
+      "fidélité"
     ],
     "negative_traits": [
-      "Gourmandise assumée",
-      "Entêtement sur principes",
-      "Difficulté à déléguer l'administratif",
-      "Méfiant envers la modernité technique",
-      "Colère rare mais impressionnante"
+      "gourmandise",
+      "difficulté à déléguer",
+      "réticence au changement technologique"
     ],
     "strengths": [
-      "Médiateur naturel conflits villageois",
-      "Connaissance intime du territoire et des familles",
-      "Charisme rassembleur",
-      "Gestion saine finances paroissiales"
+      "écoute des paroissiens",
+      "organisation des événements communautaires",
+      "discours accessible"
     ],
     "weaknesses": [
-      "Santé fragile limitant l'action",
-      "Nostalgie du 'bon vieux temps'",
-      "Incompétence informatique source d'angoisse",
-      "Fatigue croissante après 65 ans"
+      "santé fragile liée au surpoids",
+      "isolement affectif par choix de vie",
+      "maîtrise limitée de l'informatique"
     ],
     "fears": [
-      "Perte d'autonomie physique",
-      "Fermeture de l'église du village (manque de prêtres)",
-      "Oubli des rites et traditions par les jeunes",
-      "Dépendance totale à autrui"
+      "décevoir ses paroissiens",
+      "perdre l'autonomie à cause de sa santé",
+      "abandon de l'église du village"
     ],
     "ambitions": [
-      "Assurer la relève pastorale (prier pour vocations)",
-      "Rénover le chœur de l'église avant 2005",
-      "Transmettre l'histoire orale du village par écrit",
-      "Mourir 'en service', entouré de ses paroissiens"
+      "rénover le toit de l'église",
+      "maintenir le catéchisme pour les enfants",
+      "écrire ses mémoires de curé de campagne"
     ],
     "values": [
-      "Charité concrète (pas seulement spirituelle)",
-      "Justice sociale (défense petits agriculteurs)",
-      "Respect dû aux aînés",
-      "Travail bien fait (honneur du métier)",
-      "Foi incarnée dans le quotidien"
+      "charité",
+      "solidarité",
+      "humilité",
+      "respect des traditions"
     ],
-    "social_behavior": "Tutoie les aînés et intimes, vouvoie les jeunes par respect. Boit un verre de 'péket' ou vin au café 'Le Central' après les enterrements. Participe aux fêtes villageoises (ducasse, feu de la Saint-Jean). Accessible, porte ouverte au presbytère.",
+    "social_behavior": "Accueillant, visite régulièrement les paroissiens chez eux, participe aux fêtes du village.",
     "habits": [
-      "Lecture du journal 'Vers l'Avenir' (édition Luxembourg) au café le matin",
-      "Promenade quotidienne 20 min (lentement, canne) vers 16h",
-      "Rédaction sermon le samedi matin sur ordinateur",
-      "Visite aux malades et isolés chaque après-midi",
-      "Partie de cartes (Whist/Manille) le jeudi soir au café",
-      "Bénédiction des maisons en janvier (porte à porte)"
+      "petit-déjeuner copieux",
+      "promenade après le repas de midi",
+      "lecture du journal le soir"
     ],
-    "daily_routine": "06h30 Lever, bréviaire. 07h00 Messe basse (semaine) / 09h & 11h (dimanche). 08h00 Petit-déjeuner copieux (pain, beurre, confiture, fromage, café au lait bol). 09h-12h Bureau (courrier, admin, catéchèse prep, visites). 12h30 Déjeuner principal (viande, légumes, pommes de terre, vin rouge, dessert, café, digestif). 13h30 Sieste 30-45 min. 14h-18h Visites malades, catéchèse, enterrements, mariages, conseil fabrique. 19h00 Souper léger (potage, charcuterie, fromage, fruit, vin). 20h Lecture (revue 'Le Prêtre', histoire locale) ou TV (JT, Derrick). 22h Coucher."
+    "daily_routine": "Lever à 7h00, prière du bréviaire, messe à 8h30, visites aux malades l'après-midi, bureau et correspondance sur ordinateur en fin de journée, dîner léger, télévision ou lecture avant le coucher."
   },
   "beliefs": {
-    "religion": "Catholique romain",
-    "religious_practice": "Quotidienne : Messe, Bréviaire (office divin), Chapelet, Méditation, Examen de conscience. Confession hebdomadaire. Retraite annuelle (Orval/Maredsous).",
-    "political_orientation": "Centre-droit humaniste (PSC devenu CDH en 2002). Sensible au monde rural, défense services publics (poste, école, hôpital), méfiant vis-à-vis du libéralisme économique pur.",
+    "religion": "Catholicisme romain",
+    "religious_practice": "Pratiquant assidu, célèbre la messe quotidienne, observe le jeûne et les temps liturgiques.",
+    "political_orientation": "Centre-droit chrétien, proche des valeurs du Parti Social-Chrétien sans militantisme actif.",
     "personal_values": [
-      "Solidarité",
-      "Dignité humaine",
-      "Subsidiarité",
-      "Respect de la Création",
-      "Vérité dans la charité"
+      "charité",
+      "service communautaire",
+      "respect de la vie",
+      "prudence"
     ],
-    "worldview": "Le monde change trop vite, l'Église doit rester un refuge stable et un phare moral. La technique (informatique) est un outil utile pour l'administration mais ne doit pas remplacer la relation humaine. La terre et le terroir portent une vérité que les villes ont oubliée."
+    "worldview": "Le monde change, mais l'Évangile reste un ancrage ; le rôle du prêtre est d'être présent auprès des gens, surtout les plus humbles."
   },
   "languages": {
-    "native_language": "Français (Wallon compris et parlé couramment)",
+    "native_language": "Français",
     "spoken_languages": [
-      {
-        "language": "Français",
-        "level": "Langue maternelle (registre soutenu et familier)"
-      },
-      {
-        "language": "Wallon (dialecte wellinois)",
-        "level": "Courant, usage quotidien avec aînés"
-      },
-      {
-        "language": "Latin",
-        "level": "Liturgique (lecture, écriture, chant grégorien)"
-      },
-      {
-        "language": "Néerlandais",
-        "level": "Scolaire (passif, compréhension basique panneaux/admin)"
-      }
+      "Français"
     ]
   },
   "residence": {
     "current_address": {
       "street": "Rue de l'Église",
       "number": "12",
-      "postal_code": "6920",
-      "city": "Wellin",
-      "region": "Wallonie",
+      "postal_code": "6927",
+      "city": "Tellin",
+      "region": "Région wallonne",
       "country": "Belgique"
     },
-    "housing_type": "Presbytère (maison de curé) en pierre de taille (1850), 3 niveaux + grenier + cave, jardin potager clos de murs, garage attenant.",
-    "ownership": "Mis à disposition gratuite par la Fabrique d'Église / Diocèse de Namur (logement de fonction).",
-    "description": "Grand escalier pierre. Rez: cuisine-carrelée (fourneau mazout), salle à manger, salon/bureau. 1er: chambre curé, salle de bain (refaite 1990, baignoire/douche), petit bureau archives. 2e: chambre d'amis (sœurs/neveux), grenier archives paroissiales. Chauffage central mazout (citerne jardin). Double vitrage partiel (rez-de-chaussée seulement). Téléphone fixe entrée.",
-    "household_members": [
-      "P_INV_006"
-    ],
+    "housing_type": "Presbytère (maison de cure)",
+    "ownership": "Logement de fonction mis à disposition par le diocèse",
+    "description": "Maison de pierre traditionnelle avec jardinet, bureau donnant sur la rue, chambre à l'étage, salon où sont reçus les paroissiens.",
+    "household_members": [],
     "rooms": [
-      "Cuisine",
-      "Salle à manger",
-      "Salon/Bureau",
-      "Chambre curé",
-      "Salle de bain",
-      "Chambre d'amis",
-      "Grenier/Archives",
-      "Cave/Buanderie",
-      "Garage",
-      "Jardin potager"
+      "salon",
+      "salle à manger",
+      "bureau",
+      "chambre",
+      "cuisine",
+      "salle de bains",
+      "cave",
+      "grenier"
     ],
-    "neighborhood": "Centre historique du village. Face à l'église Saint-Étienne. Mairie à 50m. École communale à 100m. Café 'Le Central' à 30m. Boulangerie, boucherie, pharmacie à proximité immédiate. Calme, circulation locale seulement.",
+    "neighborhood": "Centre du village, à deux pas de l'église Saint-Martin et de l'école communale.",
     "previous_residences": [
       {
-        "address": "Grand Séminaire, Rue de Dave, Namur",
-        "start_date": "1952-09",
-        "end_date": "1958-06",
-        "reason": "Études théologie/philosophie"
+        "street": "Rue du Village",
+        "number": "45",
+        "postal_code": "5580",
+        "city": "Rochefort",
+        "region": "Région wallonne",
+        "country": "Belgique",
+        "period": "1962-1975",
+        "role": "Vicaire"
       },
       {
-        "address": "Presbytère, Marche-en-Famenne",
-        "start_date": "1958-09",
-        "end_date": "1965-08",
-        "reason": "Premier poste : Vicaire"
-      },
-      {
-        "address": "Presbytère, Rochefort",
-        "start_date": "1965-09",
-        "end_date": "1978-08",
-        "reason": "Premier poste : Curé titulaire"
-      },
-      {
-        "address": "Presbytère, Rue de l'Église 12, Wellin",
-        "start_date": "1978-09",
-        "end_date": null,
-        "reason": "Poste actuel"
+        "street": "Place de l'Église",
+        "number": "8",
+        "postal_code": "6800",
+        "city": "Libramont",
+        "region": "Région wallonne",
+        "country": "Belgique",
+        "period": "1976-1990",
+        "role": "Curé"
       }
     ]
   },
   "family": {
     "spouse_id": null,
     "children": [],
-    "family_relationships": "Proche de ses deux sœurs (P_INV_003, P_INV_004). Frère cadet Pierre (P_INV_005) décédé 1995. Neveux/nièces (enfants des sœurs) qu'il voit aux grandes fêtes (Noël, Pâques, 15 août). Parrain de nombreux enfants du village (relations spirituelles fortes). Beau-frère Albert (P_INV_016) et neveu Jean-Luc (P_INV_017) aident pour l'entretien extérieur.",
+    "family_relationships": "Célibataire par vœu sacerdotal ; entretient des liens réguliers avec sa sœur Claire (P_INV_003) et son frère Antoine (P_INV_004), ainsi qu'avec sa mère Marthe (P_INV_002) décédée en 2001.",
     "family_habits": [
-      "Déjeuner dominical alterné chez l'une des sœurs (P_INV_003 ou P_INV_004)",
-      "Pèlerinage annuel à Banneux (mai) ou Lourdes (septembre) avec famille élargie",
-      "Noël au presbytère : messe de minuit puis réveillon familial (huîtres, dinde, bûche)",
-      "15 août : Kermesse paroissiale, famille invitée au presbytère l'après-midi"
+      "repas dominical avec sa sœur quand elle vient du village voisin",
+      "visite à la tombe de ses parents le jour de la Toussaint"
     ],
     "important_family_dates": [
       {
-        "date": "1933-04-15",
-        "event": "Naissance d'André Lambert à Wellin"
+        "date": "1988-08-20",
+        "event": "Décès de son père Lucien (P_INV_001)"
       },
       {
-        "date": "1958-06-29",
-        "event": "Ordination sacerdotale en la cathédrale de Namur"
-      },
-      {
-        "date": "1978-09-01",
-        "event": "Installation comme curé de Wellin"
-      },
-      {
-        "date": "1992-11-05",
-        "event": "Décès de sa mère Marie Dubois"
-      },
-      {
-        "date": "1995-07-14",
-        "event": "Décès de son frère Pierre"
-      },
-      {
-        "date": "1998-04-15",
-        "event": "65 ans - Jubilé pastoral fêté par la paroisse"
-      },
-      {
-        "date": "2003-04-15",
-        "event": "70 ans - Dernier anniversaire dans la période"
+        "date": "2001-03-14",
+        "event": "Décès de sa mère Marthe (P_INV_002)"
       }
     ]
   },
   "relationships": {
     "romantic_history": [],
     "current_relationship": null,
-    "relationship_quality": "N/A (Célibat sacerdotal). Relations d'amitié spirituelle profonde avec certains paroissiens (direction de conscience). Amitié fraternelle avec collègues prêtres (P_INV_007, P_INV_008).",
+    "relationship_quality": "N/A (célibat sacerdotal)",
     "previous_relationships": []
   },
   "social_circle": {
     "friends": [
       "P_INV_006",
-      "P_INV_007",
-      "P_INV_008"
+      "P_INV_010"
     ],
     "colleagues": [
       "P_INV_007",
-      "P_INV_008",
-      "P_INV_015"
+      "P_INV_009"
     ],
     "neighbors": [
-      "P_INV_009",
-      "P_INV_016",
-      "P_INV_017"
+      "P_INV_005",
+      "P_INV_008"
     ],
     "acquaintances": [
-      "P_INV_010",
-      "P_INV_011",
-      "P_INV_012",
-      "P_INV_013",
-      "P_INV_014"
+      "P_INV_011"
     ],
     "social_habits": [
-      "Café 'Le Central' : présence quasi quotidienne 10h ou 17h (journal, discussions)",
-      "Partie de cartes (Whist/Manille) jeudi soir au café (équipe fixe)",
-      "Conseil de Fabrique d'Église : 1er mardi du mois 20h (présidence)",
-      "Comité des Fêtes / Kermesse : implication active (bénédiction, discours, tombola)",
-      "Visite aux aînés maison de retraite 'Les Tilleuls' (Wellin) 1x/semaine",
-      "Participation cortèges : Saint-Nicolas, Fête-Dieu, Ducasse"
+      "apéro du dimanche après la messe",
+      "pétanque avec les hommes du village",
+      "comité des fêtes paroissiales"
     ]
   },
   "education": {
-    "education_level": "Secondaire supérieur (Humanités gréco-latines) + Formation théologique universitaire (Grand Séminaire, 6 ans) - Équivalent Master en Théologie (non reconnu civilement à l'époque).",
+    "education_level": "Études supérieures ecclésiastiques (séminaire)",
     "schools": [
       {
-        "name": "École communale de Wellin",
-        "location": "Wellin",
-        "start_date": "1939-09",
-        "end_date": "1945-06",
-        "diploma": "Certificat d'études primaires"
+        "name": "École communale de Tellin",
+        "period": "1939-1945",
+        "level": "Primaire"
       },
       {
-        "name": "Petit Séminaire Saint-Quirin / Collège de Rochefort",
-        "location": "Rochefort",
-        "start_date": "1945-09",
-        "end_date": "1952-06",
-        "diploma": "Humanités gréco-latines (Rhéto)"
-      },
-      {
-        "name": "Grand Séminaire de Namur",
-        "location": "Namur",
-        "start_date": "1952-09",
-        "end_date": "1958-06",
-        "diploma": "Licence en Théologie (canonique)"
+        "name": "Séminaire de Namur",
+        "period": "1951-1962",
+        "level": "Théologie et philosophie"
       }
     ],
     "training": [
       {
-        "name": "Formation continue diocésaine (session annuelle)",
-        "organizer": "Diocèse de Namur",
-        "date": "Annuel (août)",
-        "description": "Thèmes pastoraux, liturgie, droit canon, société"
-      },
-      {
-        "name": "Stage catéchèse rénovée",
-        "organizer": "CNCD (Centre National Catéchèse)",
-        "date": "1970-04",
-        "description": "Nouvelle pédagogie catéchétique post-Vatican II"
-      },
-      {
-        "name": "Initiation informatique (obligation diocèse)",
-        "organizer": "Diocèse de Namur / Formateur externe",
-        "date": "1997-10",
-        "description": "Windows 95, Word 6.0, gestion fichiers, modem. Difficile."
+        "name": "Formation pastorale continue",
+        "period": "1998-2003",
+        "organizer": "Diocèse de Namur"
       }
     ],
     "skills": [
-      "Théologie dogmatique/morale",
-      "Liturgie (chant grégorien, rituels)",
-      "Conseil pastoral / Direction de conscience",
-      "Gestion administrative/financière (Fabrique d'Église)",
-      "Médiation conflits (familles, village)",
-      "Latin (liturgique/courant)",
-      "Wallon (oral/courant)",
-      "Rédaction (sermons, chroniques, lettres)",
-      "Soins spirituels malades/mourants",
-      "Connaissance terroir/histoire locale"
+      "prédication",
+      "catéchisme",
+      "écoute pastorale",
+      "administration paroissiale",
+      "traitement de texte basique"
     ]
   },
   "professional_life": {
-    "employment_status": "Actif (Curé titulaire)",
+    "employment_status": "En activité (ministre du culte)",
     "current_employer": {
-      "name": "Diocèse de Namur - Paroisse Saint-Étienne de Wellin (ASBL Fabrique d'Église)",
-      "industry": "Culte / Association sans but lucratif (ASBL)",
-      "location": "Wellin"
+      "name": "Diocèse de Namur",
+      "industry": "Culte catholique",
+      "location": "Namur, Belgique"
     },
-    "job_title": "Curé (Prêtre titulaire de paroisse)",
-    "job_description": "Célébration des sacrements (Eucharistie, Baptême, Mariage, Réconciliation, Onction des malades). Catéchèse (enfants/adultes). Visite aux malades/isolés (domicile, hôpital, maison retraite). Gestion administrative/financière de la paroisse (président Fabrique d'Église : budget, entretien bâtiments, cimetière). Animation vie communautaire (chorale, mouvements, kermesse). Relation avec autorités communales (mairie, CPAS, police). Entretien presbytère/église. Disponibilité 24/7 pour urgences (mourants).",
-    "start_date": "1978-09-01",
-    "work_schedule": "Variable ~60h/sem. Dimanche et fêtes obligés (2-3 messes). Disponibilité permanente. Pas d'horaires fixes. Congés : 1 semaine août (famille), 1 semaine retraite spirituelle, lundi repos relatif.",
+    "job_title": "Curé de la paroisse Saint-Martin de Tellin",
+    "job_description": "Célébration des messes, sacrements, catéchisme, visites aux malades, gestion administrative de la paroisse, animation de la vie communautaire du village.",
+    "start_date": "1986-09-01",
+    "work_schedule": "Temps plein, disponibilité selon les besoins paroissiaux, souvent le week-end.",
     "salary": {
-      "amount": 35000,
-      "currency": "BEF",
+      "amount": 1200,
+      "currency": "EUR",
       "period": "mois"
     },
     "colleagues": [
-      "P_INV_007",
-      "P_INV_008",
-      "P_INV_015"
+      "P_INV_007"
     ],
     "career_history": [
       {
-        "employer": "Diocèse de Namur - Paroisse de Marche-en-Famenne",
-        "title": "Vicaire",
-        "start_date": "1958-09",
-        "end_date": "1965-08",
-        "location": "Marche-en-Famenne"
+        "employer": "Diocèse de Namur",
+        "job_title": "Vicaire de Rochefort",
+        "start_date": "1962-06-15",
+        "end_date": "1975-08-31"
       },
       {
-        "employer": "Diocèse de Namur - Paroisse de Rochefort",
-        "title": "Curé",
-        "start_date": "1965-09",
-        "end_date": "1978-08",
-        "location": "Rochefort"
+        "employer": "Diocèse de Namur",
+        "job_title": "Curé de Libramont",
+        "start_date": "1976-09-01",
+        "end_date": "1985-08-31"
       },
       {
-        "employer": "Diocèse de Namur - Paroisse de Wellin",
-        "title": "Curé",
-        "start_date": "1978-09",
-        "end_date": null,
-        "location": "Wellin"
+        "employer": "Diocèse de Namur",
+        "job_title": "Curé de Tellin",
+        "start_date": "1986-09-01",
+        "end_date": null
       }
     ],
     "professional_habits": [
-      "Rédaction sermon samedi matin sur ordinateur (Word 6.0/97), impression jet d'encre",
-      "Lecture hebdomadaire revue 'Le Prêtre' et 'La Vie'",
-      "Visite systématique nouvelles familles (bénédiction maison, inscription catéchèse)",
-      "Bénédiction maisons janvier (porte-à-porte, agenda papier)",
-      "Tenue registres paroissiaux (baptêmes, mariages, sépultures) à la main (encre)",
-      "Comptabilité Fabrique : registres papier + Excel basique (depuis 1998)"
+      "prépare ses homélies le lundi",
+      "note ses rendez-vous dans un agenda papier",
+      "utilise l'ordinateur pour le bulletin paroissial"
     ]
   },
   "financial_situation": {
-    "economic_level": "Modeste mais sans souci matériel (logement, chauffage, électricité, téléphone, assurance voiture fournis par la paroisse/Fabrique). Épargne de précaution solide.",
+    "economic_level": "Modeste",
     "income_sources": [
-      "Traitement diocésain (portion congrue) : ~35.000 BEF/mois (versé trimestriellement)",
-      "Casuel personnel (part sur offrandes mariages, enterrements, messes) : ~15.000 BEF/an variable",
-      "Héritage familial (vente parts ferme 'Champ du Bois' 1990) : capital placé"
+      "traitement diocésain",
+      "quêtes et offrandes",
+      "intérêts d'épargne"
     ],
     "bank_accounts": [
       {
-        "bank": "CGER (Banque de la Poste)",
-        "type": "Compte à vue",
-        "currency": "BEF/EUR"
-      },
-      {
-        "bank": "CGER",
-        "type": "Livret d'épargne (taux réglementé)",
-        "currency": "BEF/EUR"
-      },
-      {
-        "bank": "Banque Bruxelles Lambert (BBL)",
-        "type": "Compte titres (Obligations d'État belges OLO)",
-        "currency": "BEF/EUR"
+        "bank": "Fortis Banque",
+        "account_type": "Compte courant",
+        "currency": "EUR",
+        "branch": "Marche-en-Famenne"
       }
     ],
     "loans": [],
     "mortgage": null,
-    "savings": "Environ 500.000 BEF (≈ 12.400 EUR) sur livret CGER + 1.000.000 BEF (≈ 24.800 EUR) en OLO chez BBL. Constitutions 1990 (héritage).",
+    "savings": null,
     "monthly_expenses": [
-      "Nourriture personnelle (vin, fromages, charcuterie, spécialités) : ~8.000 BEF",
-      "Vêtements ecclésiastiques (soutanes, habits, chaussures orthopédiques) : ~3.000 BEF/mois lissé",
-      "Voiture (carburant, entretien, assurance part personnelle) : ~5.000 BEF",
-      "Cadeaux/charité personnelle (quêtes, familles dans le besoin) : ~5.000 BEF",
-      "Presse (abonnements journaux, revues) : ~1.500 BEF",
-      "Téléphone (communications locales/modem) : inclus paroisse mostly"
-    ],
-    "financial_habits": "Gestion rigoureuse budget paroissial (registres papier + Excel). Comptabilité personnelle mentale. Paie tout en espèces (retraits guichet CGER). Méfiance chèques/cartes bancaires. Utilise Minitel (3615 CGER) ou téléphone pour consulter solde bourse. Pas de placement risqué. Donne généreusement (quête, œuvres) mais contrôle destination."
-  },
-  "health": {
-    "general_condition": "Fragile. Obésité morbide (IMC ~37,5). Essoufflement à l'effort modéré (monter escalier presbytère). Douleurs articulaires chroniques (hanches, genoux, lombaires). Hypertension artérielle stabilisée. Diabète de type 2 diagnostiqué 1995, équilibré difficilement (gourmandise). Fatigue croissante fin de période (70 ans).",
-    "medical_history": [
       {
-        "date": "1960",
-        "event": "Appendicectomie (urgence)"
+        "category": "Nourriture",
+        "amount": 300,
+        "currency": "EUR"
       },
       {
-        "date": "1990",
-        "event": "Angine de poitrine stable (coronarographie normale, traitement médical)"
+        "category": "Électricité et chauffage",
+        "amount": 150,
+        "currency": "EUR"
       },
       {
-        "date": "1995-03",
-        "event": "Diagnostic Diabète de type 2 (glycémie à jeun 1.80 g/L)"
+        "category": "Téléphone",
+        "amount": 80,
+        "currency": "EUR"
       },
       {
-        "date": "2001-01",
-        "event": "Chute dans escalier presbytère (glace), contusion hanche gauche, pas de fracture. Déclenche canne."
+        "category": "Assurance voiture",
+        "amount": 60,
+        "currency": "EUR"
       }
     ],
+    "financial_habits": "Gère prudemment ses comptes, préfère les paiements en espèces pour les petits montants, utilise son ordinateur pour tenir un budget paroissial simple."
+  },
+  "health": {
+    "general_condition": "Correct, malgré un embonpoint important et une hypertension sous contrôle.",
+    "medical_history": [
+      "grippe saisonnière",
+      "entorse de la cheville (1999)"
+    ],
     "chronic_conditions": [
-      "Obésité (Grade 2/3, IMC 37.5)",
-      "Hypertension artérielle essentielle",
-      "Diabète de type 2 (insulinorésistant, traitement oral)",
-      "Coxarthrose bilatérale (gauche > droite), gonarthrose",
-      "Hyperuricémie (crises de goutte occasionnelles, pied droit)",
-      "Dyslipidémie (cholestérol LDL élevé)"
+      "hypertension artérielle",
+      "surpoids sévère"
     ],
-    "allergies": [
-      "Pénicilline (éruption cutanée généralisée, 1972)"
-    ],
+    "allergies": [],
     "medications": [
-      "Métformine 850 mg (Glucophage) : 1 cp midi, 1 cp soir",
-      "Glimepiride 2 mg (Amaryl) : 1 cp matin",
-      "Amlodipine 5 mg (Norvasc) : 1 cp matin",
-      "Allopurinol 100 mg (Zyloric) : 1 cp soir",
-      "Oméprazole 20 mg (Mopral) : 1 cp matin (protection gastrique)",
-      "Vitamine D (Uvedose) : 1 ampoule / 2 mois (hiver)",
-      "Paracétamol 1g (Dafalgan) : PRN douleurs articulaires (max 3/j)"
+      {
+        "name": "Atenolol",
+        "dosage": "50 mg",
+        "frequency": "1 fois par jour",
+        "reason": "Hypertension"
+      }
     ],
     "medical_contacts": [
-      "P_INV_010",
-      "P_INV_011",
       "P_INV_012"
     ],
     "vaccinations": [
       {
-        "name": "Tétanos (rappel)",
-        "date": "1998-05"
+        "vaccine": "Tétanos",
+        "date": "1998-10-01"
       },
       {
-        "name": "Grippe saisonnière",
-        "date": "Annuel (octobre) depuis 1995"
+        "vaccine": "Grippe",
+        "date": "2000-11-01"
       },
       {
-        "name": "Pneumocoque (Pneumo 23)",
-        "date": "2000-11"
+        "vaccine": "Grippe",
+        "date": "2001-11-01"
+      },
+      {
+        "vaccine": "Grippe",
+        "date": "2002-11-01"
+      },
+      {
+        "vaccine": "Grippe",
+        "date": "2003-11-01"
       }
     ],
     "medical_habits": [
-      "Contrôle glycémie capillaire 2x/jour (matin/soir) par infirmière libérale (P_INV_012)",
-      "Consultation mensuelle obligatoire Dr Simon (P_INV_010) : tension, poids, pieds, HbA1c trimestrielle",
-      "Consultation cardiologue Dr Leclerc (P_INV_011) 1x/an (Namur, conduit par sœur/neveu)",
-      "Régime 'sans sel, sans sucre, peu de graisses' prescrit -> transgressé souvent (repas paroissiaux, fêtes)",
-      "Marche prescrite 30 min/jour -> réalité 10 min lent avec canne",
-      "Soins pieds (podologue) 1x/2 mois (diabète)"
+      "consultation annuelle chez le médecin",
+      "tension artérielle prise chez le pharmacien du village"
     ]
   },
   "lifestyle": {
     "daily_routine": [
-      "06h30 Lever, toilette, bréviaire",
-      "07h00 Messe (semaine) / 09h & 11h (dimanche)",
-      "08h00 Petit-déjeuner copieux",
-      "09h-12h Bureau/Visites/Admin",
-      "12h30 Déjeuner principal (vin rouge)",
-      "13h30 Sieste 30-45 min",
-      "14h-18h Catéchèse/Visites/Enterrements/Mariages/Conseil Fabrique",
-      "16h00 Promenade lente 20 min (canne)",
-      "19h00 Souper léger (potage, fromage, vin)",
-      "20h Lecture/TV (JT, Derrick, Columbo, Questions à la Une)",
-      "22h Coucher"
+      "Lever à 7h00",
+      "Prière et bréviaire",
+      "Messe à 8h30",
+      "Visites aux malades",
+      "Bureau et correspondance",
+      "Dîner à 19h00",
+      "Lecture ou télévision",
+      "Coucher à 22h30"
     ],
     "weekly_routine": [
-      "Lundi : Repos relatif, bureau, paperasse, comptabilité",
-      "Mardi : Réunion doyenné (secteur Wellin-Tellin) matin / Conseil Fabrique 1er mardi soir",
-      "Mercredi : Catéchèse enfants 14h / Visites malades après-midi",
-      "Jeudi : Confessions 17h / Soirée cartes café 20h",
-      "Vendredi : Confessions 17h / Préparation sermon dimanche / Visites familles",
-      "Samedi : Sermon ordinateur matin / Messe anticipée 18h / Accueil paroissiens",
-      "Dimanche : Messes 9h & 11h / Repas famille ou presbytère / Visites afternoon / Vépres 17h"
+      "Lundi : préparation des homélies",
+      "Mardi : catéchisme",
+      "Mercredi : visite aux personnes âgées",
+      "Jeudi : repos et promenade",
+      "Vendredi : chemin de croix",
+      "Samedi : confessions et préparation du week-end",
+      "Dimanche : messes et apéro paroissial"
     ],
     "food_preferences": [
-      "Cuisine wallonne traditionnelle : Boulets à la liégeoise (sauce lapin), Jambon d'Ardenne, Chicons au gratin, Salade de pissenlits (lardons/œuf), Tarte au riz, Gâteau battu",
-      "Viande rouge (bœuf, porc) quasi quotidienne au déjeuner",
-      "Vin rouge (Bordeaux AC, Côtes du Rhône, Bourgogne) : 1/2 à 1 bouteille/jour aux repas",
-      "Fromages forts (Herve, Roquefort, Vieux Chimay)",
-      "Pâtisseries (éclairs, religieuses, tarte fruits de saison)",
-      "Café fort (bol matin, petit noir après repas)",
-      "Digestif (Genièvre/Péket, Cognac, Calvados) après café"
+      "cuisine traditionnelle belge",
+      "pot-au-feu",
+      "carbonnades",
+      "gaufres",
+      "fromage de Herve",
+      "légumes du jardin"
     ],
-    "smoking": "Non-fumeur depuis 1975 (arrêt sur ordre médical suite angine). Ancien fumeur pipe (2-3 pipes/jour) et cigarettes (paquet/semaine) jusqu'à 42 ans.",
-    "alcohol_consumption": "Quotidien, modéré à élevé selon normes médicales : 2-3 verres vin rouge (15-20cl) aux deux repas principaux + 1 digestif (3cl) soir. Vin de messe (rouge doux) occasionnel. Socialement accepté et intégré à l'hospitalité.",
+    "smoking": "Non-fumeur (ancien fumeur, arrêté en 1975)",
+    "alcohol_consumption": "Modéré, un verre de vin rouge avec le repas, bière locale occasionnelle",
     "sports": [
-      "Marche lente (promenade quotidienne 20 min, canne)",
-      "Pétanque (boulodrome village) : partie occasionnelle dimanche après-midi ou kermesse"
+      "marche",
+      "pétanque"
     ],
-    "transportation": "Voiture personnelle : Peugeot 405 Break 1.9 Diesel (1994), couleur gris métallisé, boîte manuelle. Conduite prudente, trajets courts (paroisse, Namur hôpital, sœurs). Permis B (format papier rose 3 volets). Pas de GPS (carte Michelin).",
+    "transportation": "Voiture personnelle (Peugeot 205 de 1991) et marche à pied",
     "shopping_habits": [
-      "Épicerie du village (Mme Martin) : frais quotidiens (pain, lait, journal, fromage)",
-      "Boucherie (M. Dubois) : viande commande hebdo",
-      "Supermarché Match (Marche-en-Famenne, 15km) : 1x/semaine (samedi matin), conduit par sœur P_INV_003 ou neveu P_INV_017 (courses lourdes, vin, lessive)",
-      "Marché de Wellin (vendredi matin) : légumes, fruits, fleurs, vêtements"
+      "achats chez le boulanger du village",
+      "marché hebdomadaire de Tellin",
+      "supermarché à Marche-en-Famenne une fois par mois"
     ],
     "household_habits": [
-      "Ménage complet (sol, poussière, sanitaires, vitres) : gouvernante P_INV_006 (3 matins/sem : lu, mer, ven)",
-      "Lessive / Repassage : P_INV_006 (linge personnel, aubes, surplis, nappes autel)",
-      "Jardin potager / Tonte pelouse / Bois chauffage : Neveu P_INV_017 + jeune paroissien (job étudiant), supervision curé",
-      "Courses lourdes (caves, mazout, granulés) : Fabrique d'église / Neveu",
-      "Entretien chaudière mazout : contrat entretien chauffagiste local (annuel)"
+      "ménage fait par Germaine (P_INV_005) deux fois par semaine",
+      "arrosage du jardin potager",
+      "entretien du jardin fleuri devant l'église"
     ]
   },
   "interests": {
     "hobbies": [
-      "Lecture : Histoire locale (Ardenne), Théologie (von Balthasar, Congar), Romans terroir (Simenon, Bernanos, Mauriac, Giono)",
-      "Généalogie : Fichiers familles wellinoises (registres paroissiaux, archives état civil)",
-      "Jardinage : Rosiers (collection anciens), Légumes (tomates, poireaux, choux), Herbes aromatiques",
-      "Écriture : Chroniques paroissiales (bulletin mensuel), Mémoires (cahiers d'écolier), Sermons",
-      "Cartes : Whist, Manille, Belote (café jeudi, presbytère dimanche)"
+      "lecture de théologie et d'histoire locale",
+      "jardinage",
+      "écoute d'orgue"
     ],
     "sports": [
-      "Pétanque",
-      "Marche lente"
+      "marche",
+      "pétanque"
     ],
     "music": [
-      "Chant grégorien (écoute CD, chant à l'office)",
-      "Musique classique : Bach (Cantates, Orgue), Mozart (Requiem), Haendel (Messie)",
-      "Chanson française années 50-70 : Brel, Brassens, Ferrat, Barbara, Aznavour (radio/TV)",
-      "Fanfare locale : Harmonie Royale 'L'Union' Wellin (concerts kermesse, processions)"
+      "orgue classique",
+      "chant grégorien",
+      "chanson française (Brassens, Brel)"
     ],
     "movies": [
-      "Cinéma paroissial (salle 'Le Rex', 1x/mois) : Films classiques, religieux (Ben-Hur, Mission, François d'Assise), Comédies françaises (De Funès, Fernandel)",
-      "TV : 'Le Jour du Seigneur' (dimanche 10h), 'Questions à la Une', 'Thierry la Fronde', 'Derrick', 'Columbo', 'Les Enquêtes du commissaire Maigret', JT 19h30 RTBF"
+      "Le Nom de la Rose",
+      "Les Vacances de Monsieur Hulot"
     ],
     "books": [
-      "Bible TOB (Traduction Œcuménique de la Bible)",
-      "Catéchisme de l'Église Catholique (1992, édition française)",
-      "Histoire de l'Église en Belgique (Luykx, Vanysacker)",
-      "Romans : Simenon (Maigret & romans durs), Bernanos (Journal d'un curé de campagne), Mauriac (Thérèse Desqueyroux)",
-      "Revues : 'Études', 'La Vie', 'Le Prêtre', 'Revue Théologique de Louvain'"
+      "La Bible",
+      "Vies des saints",
+      "L'Histoire de Tellin",
+      "Georges Simenon"
     ],
     "television": [
-      "RTBF La Une (chaîne principale)",
-      "RTL-TVI (depuis 1987, informations, divertissement)",
-      "Émissions religieuses (Le Jour du Seigneur, Messe), JT 19h30, Séries policières (Derrick, Columbo, Maigret), Sports (Tour de France, Liège-Bastogne-Liège, Foot belge), 'Feux de l'amour' (regardé discrètement après déjeuner)"
+      "Journal télévisé RTBF 19h",
+      "Messe télévisée du dimanche",
+      "Théâtre à la télévision"
     ],
     "games": [
-      "Cartes : Whist (préféré), Manille, Belote",
-      "Mots croisés (niveau moyen) : Journal 'Vers l'Avenir' quotidien",
-      "Patience (Réussite) : cartes seul au presbytère"
+      "belote avec les amis du village",
+      "mots croisés"
     ],
     "technology": [
-      "Ordinateur : Intel 486 DX50, 16 Mo RAM, Windows 95, Modem 56k (don diocèse 1997)",
-      "Téléphone fixe : Belgacom, appareil à touches (Sagem), répondeur intégré (depuis 1999)",
-      "Minitel (Terminal 1B standard) : Annuaire, Banque (3615 CGER), Météo (don diocèse 1990)",
-      "Magnétoscope VHS (Panasonic) : Enregistrement Messe TV, films, documentaires",
-      "Appareil photo argentique (Canon AE-1 Program) : Photos paroisse, familles, voyages",
-      "Imprimante jet d'encre (HP DeskJet 500C) : Bruyante, cartouches chères"
+      "traitement de texte sur Windows 95",
+      "courrier électronique par modem 56k"
     ],
     "other_interests": [
-      "Archives paroissiales : Tri, classement, transcription registres anciens (XVIIe/XVIIIe)",
-      "Restauration petit mobilier liturgique (chandeliers, encensoirs, burettes) : bricolage minutieux",
-      "Vin de messe : Sélection annuelle chez négociant (Montaigu), dégustation avec P_INV_007",
-      "Philatélie : Timbres Vaticans, belges (thème religieux), classeurs héritage père"
+      "promenades en forêt de Saint-Hubert",
+      "fêtes de village"
     ]
   },
   "travel": {
-    "travel_habits": "Rares déplacements longs. Pèlerinages annuels (Banneux, Lourdes). Vacances : 1 semaine août chez sœur P_INV_003 à la côte (De Panne) ou Ardennes. Retraite spirituelle annuelle (3-4 jours) à l'Abbaye d'Orval ou Maredsous. Voyage exceptionnel Rome pour Jubilé 2000. Déplacements professionnels : Namur (évêché, hôpital), doyenné, formations.",
+    "travel_habits": "Voyages rares, généralement en groupe paroissial ou familial, préférence pour les pèlerinages et le repos dans les Ardennes.",
     "favorite_destinations": [
-      "Abbaye Notre-Dame d'Orval (retraite, bière, fromage, paix)",
-      "Banneux (Notre-Dame des Pauvres, accessibilité)",
-      "Lourdes (souvenirs jeunesse, espérance malades)",
-      "De Panne (côte, mer, famille, changement d'air)",
-      "Rome (Saint-Pierre, Vatican, Jubilé 2000 - souvenir marquant)"
+      "Lourdes",
+      "Roche-en-Ardenne",
+      "Durbuy"
     ],
     "past_trips": [
       {
-        "date": "1998-08-10",
-        "destination": "De Panne (chez sœur P_INV_003)",
-        "purpose": "Vacances annuelles (1 semaine)",
+        "destination": "Rome, Italie",
+        "period": "1980-10-01 to 1980-10-15",
         "companions": [
-          "P_INV_003"
+          "P_INV_006"
         ]
       },
       {
-        "date": "1999-05-15",
-        "destination": "Banneux",
-        "purpose": "Pèlerinage paroissial (car, 2 jours)",
+        "destination": "Lourdes, France",
+        "period": "1995-08-01 to 1995-08-08",
         "companions": [
-          "P_INV_007",
-          "Paroissiens"
+          "P_INV_010"
         ]
       },
       {
-        "date": "2000-10-05",
-        "destination": "Rome (Vatican)",
-        "purpose": "Pèlerinage Jubilé 2000 (groupe diocèse Namur, avion+bus, 5 jours)",
+        "destination": "Roche-en-Ardenne, Belgique",
+        "period": "1999-07-15 to 1999-07-22",
         "companions": [
-          "P_INV_007",
-          "P_INV_008",
-          "Prêtres diocèse"
-        ]
-      },
-      {
-        "date": "2001-08-20",
-        "destination": "Abbaye d'Orval",
-        "purpose": "Retraite spirituelle annuelle (4 jours)",
-        "companions": []
-      },
-      {
-        "date": "2002-08-12",
-        "destination": "De Panne (chez sœur P_INV_003)",
-        "purpose": "Vacances annuelles (1 semaine)",
-        "companions": [
-          "P_INV_003",
-          "P_INV_004"
+          "P_INV_006"
         ]
       }
     ],
-    "planned_trips": [
-      {
-        "date": "2003-08-15",
-        "destination": "De Panne",
-        "purpose": "Vacances annuelles (1 semaine)",
-        "companions": [
-          "P_INV_003"
-        ]
-      },
-      {
-        "date": "2003-10-01",
-        "destination": "Abbaye d'Orval",
-        "purpose": "Retraite spirituelle annuelle (4 jours)",
-        "companions": []
-      },
-      {
-        "date": "2003-05-01",
-        "destination": "Banneux",
-        "purpose": "Pèlerinage paroissial (si santé permet)",
-        "companions": [
-          "P_INV_007"
-        ]
-      }
-    ],
+    "planned_trips": [],
     "travel_companions": [
-      "P_INV_003",
-      "P_INV_004",
-      "P_INV_007",
-      "P_INV_008"
+      "P_INV_006",
+      "P_INV_010"
     ]
   },
   "administrative_life": {
     "bank": [
-      "CGER (Banque de la Poste) - Compte principal",
-      "Banque Bruxelles Lambert (BBL) - Titres/OLO"
+      {
+        "name": "Fortis Banque",
+        "branch": "Marche-en-Famenne",
+        "account_type": "Courant"
+      }
     ],
     "insurance": [
-      "Mutualité Chrétienne (MC) - Soins santé (affiliation prêtre diocèse)",
-      "Ethias - Assurance Auto (Peugeot 405) + RC Vie Privée",
-      "Assurance 'Clergé' Diocèse de Namur (Retraite complémentaire, Invalidité, Décès)"
+      {
+        "type": "Responsabilité civile",
+        "provider": "Ethias"
+      },
+      {
+        "type": "Assurance automobile",
+        "provider": "AXA"
+      },
+      {
+        "type": "Mutuelle chrétienne",
+        "provider": "Solidaris"
+      }
     ],
-    "telephone_provider": "Belgacom (ligne fixe analogique, abonnement standard, facture détaillée)",
-    "internet_provider": "Belgacom (accès RTC commuté via ligne téléphonique, identifiant 'skynet' ou 'belgacom.net', facturation à la minute locale)",
+    "telephone_provider": "Belgacom",
+    "internet_provider": "Skynet (Belgacom)",
     "subscriptions": [
-      "Journal 'Vers l'Avenir' (édition Luxembourg) - Quotidien (livré porte)",
-      "Revue 'Le Prêtre' - Mensuel",
-      "Revue 'Études' - Mensuel",
-      "Télépro (programme TV) - Hebdomadaire",
-      "Bulletin communal Wellin - Mensuel"
+      "Le Soir",
+      "La Libre Belgique",
+      "Croire et Vivre (revue diocésaine)"
     ],
     "vehicles": [
       {
-        "brand": "Peugeot",
-        "model": "405 Break",
-        "year": 1994,
-        "fuel": "Diesel",
-        "plate": "123-ABC-456",
-        "usage": "Quotidien paroissial, courses, visites, Namur"
+        "make": "Peugeot",
+        "model": "205",
+        "year": 1991,
+        "license_plate": "DEF-123",
+        "owner": "Antoine Dubois (PERSON_001)"
       }
     ],
     "official_documents": [
-      "Carte d'identité belge (format cartonné papier, photo collée, valable 5 ans, renouvelée 2001)",
-      "Permis de conduire (format papier rose 3 volets, modèle européen 1990, valable à vie)",
-      "Carte de membre Mutualité Chrétienne (MC)",
-      "Certificat d'immatriculation véhicule (carte grise papier)",
-      "Passeport belge (bourdeaux, lisible machine, valable 5 ans, émis 1999 pour Rome)"
+      "Carte d'identité belge",
+      "Passeport belge",
+      "Acte de baptême",
+      "Acte d'ordination sacerdotale",
+      "Permis de conduire B"
     ],
     "administrative_contacts": [
-      "P_INV_013",
-      "P_INV_014",
-      "P_INV_015"
+      "P_INV_008"
     ]
   },
   "digital_profile": {
     "computer_owner": true,
     "computer_usage": [
-      "Traitement de texte (sermons, lettres officielles, comptes-rendus conseil fabrique, chroniques bulletin paroissial)",
-      "Tableur (budget annuel Fabrique d'Église : recettes/dépenses, suivi quêtes, simple addition/soustraction)",
-      "Base de données légère (Cardfile Windows / Fichier adresses paroissiens : noms, adresses, téléphone, dates sacrements)",
-      "Jeux (Solitaire, Démineur) - détente",
-      "Connexion Internet rare (modem 56k) : site diocèse Namur, horaires trains SNCB, météo, annuaire pages blanches"
+      "traitement de texte",
+      "comptabilité paroissiale",
+      "courrier électronique",
+      "navigation internet occasionnelle"
     ],
-    "computer_skill_level": "Débutant / Autodidacte laborieux. Ne maîtrise que l'ouverture/fermeture, Word, impression. Ne comprend pas arborescence fichiers, ni gestion disques, ni maintenance.",
-    "typing_skill": "Deux doigts (chasse et picore), regard sur clavier. Lent (~15 mots/min). Fatigue doigts (arthrose).",
-    "internet_usage": "Très rare (1x/semaine max). Connexion modem 56k bruyante (grésillements), coûteuse (facture téléphone locale + temps). Ne 'surfe' pas. Va sur 2-3 URL connues (diocèse, météo, SNCB). Déconnecte vite. Peur facture / virus.",
-    "email_usage": "Adresse fournie par diocèse : a.lambert@diocese-namur.be (ou skynet.be). Vérifie 1 fois/semaine (samedi matin). Ne sait pas ouvrir pièce jointe. Répond rarement (préfère téléphone/courrier). Ne gère pas spam (peu reçu).",
+    "computer_skill_level": "Débutant à intermédiaire",
+    "typing_skill": "Deux doigts, lent",
+    "internet_usage": "Occasionnel (quelques heures par semaine)",
+    "email_usage": "Oui, adresse chez skynet.be consultée via Outlook Express",
     "favorite_applications": [
-      "Microsoft Word 6.0 (puis Word 97 sur CD-ROM installé 1998)",
-      "Microsoft Excel 5.0 (puis Excel 97)",
-      "Cardfile (fichier adresses natif Windows)",
-      "Solitaire / Démineur",
-      "HyperTerminal (connexion modem)",
-      "Internet Explorer 4.0 (puis 5.0) - utilisé 2 min/semaine"
+      "Microsoft Word 97",
+      "Microsoft Excel 97",
+      "Outlook Express",
+      "Internet Explorer 5.0"
     ],
-    "file_organization": "Arborescence plate sur C:\\ : DOSSIER_PAROISSE (sous-dossiers : SERMONS, LETTRES, COMPTES, LISTES), MES_DOCS (peu utilisé). Sauvegarde irrégulière sur disquettes 3.5\" 1.44 Mo (étiquetées 'Sermons 98', 'Comptes 99'...). Perte données fréquente (disquettes HS, suppression erreur). Pas de sauvegarde sur disque dur (peur 'emplir' le disque).",
+    "file_organization": "Dossiers par année et par sujet (sermons, comptes, correspondance) sur le disque C:",
     "computer_habits": [
-      "Allume ordinateur samedi 9h pour taper sermon (1h-2h)",
-      "Imprime sur HP DeskJet 500C (bruyante, lent, bourrages papier)",
-      "Éteint complètement (bouton avant + coupe secteur multiprise) par peur orage/incendie/consommation",
-      "Ne fait jamais mise à jour Windows (peur casser)",
-      "Ne défragmente jamais disque",
-      "Appelle neveu P_INV_017 ou vicaire P_INV_008 si 'ça ne marche plus' (écran bleu, imprimante, modem)"
+      "allume l'ordinateur le soir après le dîner",
+      "fait des sauvegardes sur disquette 3,5 pouces",
+      "n'utilise pas l'ordinateur le dimanche"
     ],
     "typical_documents": [
-      "Sermons (.doc) : nommés SERM_YYYYMMDD.doc",
-      "Lettres officielles (.doc) : EVÊQUE, MAIRIE, FAMILLES",
-      "Budgets annuels (.xls) : BUDGET_YYYY.xls",
-      "Listes paroissiens (.crd / .txt) : PAROISSIENS.CRD",
-      "Chroniques bulletin (.doc) : BULLETIN_MMYYYY.doc"
+      "homélies",
+      "bulletin paroissial mensuel",
+      "comptes de la fabrique d'église",
+      "courrier à l'évêché"
     ],
-    "digital_personality": "Méfiant, utilitaire strict, angoissé par la perte de données et la complexité technique. Impressionné par la 'machine' mais la maîtrise mal.voit l'informatique comme une contrainte administrative imposée par l'évêché, utile pour la lisibilité des documents, mais secondaire face au relationnel et au papier. 'Le bon Dieu n'a pas besoin de Windows pour nous entendre.'",
-    "privacy_habits": "Pas de mot de passe session Windows 95 (démarrage direct). Fichiers sensibles (comptes, courriers intimes) imprimés et classés dans armoire verrouillée (clé sur lui). Détruit disquettes défectueuses (ciseaux/cassage). Ne comprend pas 'virus informatique', 'hameçonnage', 'cookie'. Confiance absolue dans le 'système' diocésain/étatique."
+    "digital_personality": "Prudent et curieux, voit l'informatique comme un service utile mais reste méfiant des heures passées devant l'écran.",
+    "privacy_habits": "Ne partage pas son mot de passe, n'imprime pas les documents sensibles, conserve les lettres importantes sous format papier."
   },
   "personality_constraints": {
     "fixed_facts": [
-      "Curé de campagne (Wellin, province Luxembourg, Belgique)",
-      "Né en 1933 (65 ans en 1998, 70 ans en 2003)",
-      "Obèse (corpulence massive)",
-      "Engagé dans la vie de sa commune (conseil fabrique, kermesse, relations mairie, visites)",
-      "Très aimé de ses paroissiens (accessible, généreux, humoriste, pasteur proche)",
-      "Ordinateur durant la période : Intel 80486 DX50, 16 Mo RAM, SVGA, 512 Ko VRAM, Sound Blaster 16, DD 800 Mo, Windows 95, Modem 56k, Souris (don diocèse 1997)"
+      "Homme, curé de campagne, obèse, né en 1933, engagé dans la vie de sa commune, très aimé de ses paroissiens."
     ],
     "inferred_facts": [
-      "Âge 65-70 ans -> Prêtre expérimenté, proche âge limite canonique (75 ans), autorité naturelle",
-      "Célibat ecclésiastique -> Pas d'épouse ni enfants biologiques, famille = paroisse + famille sang (sœurs/neveux)",
-      "Milieu rural wallon -> Wallon langue affective, culture terroir, repas copieux, vin, convivialité café",
-      "Obésité + âge + sédentarité relative -> Comorbidités probables : Diabète T2, HTA, Arthrose, Dyslipidémie, Apnée sommeil",
-      "Ordinateur 486 en 1998 (sorti 1991-92) -> Machine ancienne, don diocèse ou achat occasion budget serré, pas priorité personnelle",
-      "Très aimé -> Réseau social dense (voisins, collègues, maires, médecins, familles), soutien moral et pratique fort"
+      "Prêtre catholique belge célibataire résidant en presbytère",
+      "Exerce son ministère dans le diocèse de Namur (région wallonne)",
+      "Âgé de 65 à 70 ans durant la période 1998-2003"
     ],
     "invented_facts": [
-      "Identité complète : André Joseph Lambert, né 15/04/1933 Wellin",
-      "Parents : Henri Lambert (1900-1985, paysan) & Marie Dubois (1905-1992, ménagère) -> P_INV_001, P_INV_002",
-      "Fraternité : Sœur aînée Jeanne (1930, agricultrice Wellin) P_INV_003, Sœur cadette Marguerite (1938, inst. retraitée Namur) P_INV_004, Frère Pierre (1940-1995, ouvrier Charleroi) P_INV_005",
-      "Gouvernante/Amie : Marie Martin (1942, au presbytère depuis 1985) P_INV_006",
-      "Collègues prêtres : Abbé François Dupont (1945, curé Sohier, ami proche) P_INV_007, Abbé Michel Martin (1955, curé Tellin) P_INV_008",
-      "Bourgmestre : Gérard Desmet (1948, PSC/CDH, voisin) P_INV_009",
-      "Médecin traitant : Dr Antoine Simon (1950, Wellin, suit diabète/HTA) P_INV_010",
-      "Cardiologue : Dr Pierre Leclerc (1955, CHU Namur) P_INV_011",
-      "Infirmière libérale : Sophie Dupont (1965, glycémies quotidiennes) P_INV_012",
-      "Notaire : Me Jacques Durand (1952, successions famille) P_INV_013",
-      "Secrétaire mairie : Michel Lambert (1960, homonyme, actes état civil) P_INV_014",
-      "Comptable Fabrique : Lucien Bernard (1940, trésorier bénévole) P_INV_015",
-      "Beau-frère : Albert Dubois (1928, mari de Jeanne, agriculteur retraité) P_INV_016",
-      "Neveu aide : Jean-Luc Dubois (1960, fils Jeanne, agriculteur, jardin/bois presbytère) P_INV_017",
-      "Parcours pro : Vicaire Marche (58-65), Curé Rochefort (65-78), Curé Wellin (78-...)",
-      "Maladies chroniques détaillées + traitements (Métformine, Glimépiride, Amlodipine, Allopurinol, Omeprazole)",
-      "Voiture : Peugeot 405 Break Diesel 1994",
-      "Banques : CGER (compte/épargne) + BBL (OLO)",
-      "Assurances : MC, Ethias, Assurance Clergé",
-      "Voyages : De Panne (vacances), Banneux/Lourdes (pèlerinages), Rome (Jubilé 2000), Orval (retraites)",
-      "Logiciels : Word/Excel 6.0/95/97, Cardfile, IE4/5, HyperTerminal",
-      "Habitudes numériques : 2 doigts, modem bruyant, disquettes, pas MAJ, peur virus, impression papier refuge"
+      "Nom complet : Antoine Dubois, né le 1933-06-18 à Tellin (Belgique) (INVENTED_FACT)",
+      "Ordonné prêtre en 1962, vicaire à Rochefort jusqu'en 1975, curé de Libramont de 1976 à 1985, curé de Tellin depuis 1986 (INVENTED_FACT)",
+      "Père Lucien Dubois (P_INV_001), décédé le 1988-08-20 ; mère Marthe Dubois (P_INV_002), décédée le 2001-03-14 ; sœur Claire (P_INV_003) et frère Antoine (P_INV_004) (INVENTED_FACT)",
+      "Voisine et aide ménagère Germaine Lemaire (P_INV_005) vient deux fois par semaine depuis 1995 (INVENTED_FACT)",
+      "Ami prêtre Henri Meunier (P_INV_006), vicaire Sébastien Leclerc (P_INV_007), bourgmestre André Fontaine (P_INV_008), évêque François Richer (P_INV_009), amie paroissienne Marie-Louise Dupont (P_INV_010), boulanger Jacques Morel (P_INV_011), docteur Paul Lambert (P_INV_012) (INVENTED_FACT)",
+      "Ordinateur personnel : Intel 80486 à 50 MHz, 16 Mo de RAM, SVGA, 512 Ko de mémoire vidéo, carte son Sound Blaster 16, disque dur C: de 800 Mo, OS Windows 95, modem 56 Kbps, souris ; acquis d'occasion vers 1996 et conservé car suffisant pour le traitement de texte, la comptabilité paroissiale et l'email occasionnel (INVENTED_FACT, justifie l'ancienneté de la machine par rapport à la fin de la période en 2003)",
+      "Adresse actuelle : presbytère, Rue de l'Église 12, 6927 Tellin (INVENTED_FACT)",
+      "Hypertension traitée par Atenolol, surpoids sévère sans autre pathologie déclarée (INVENTED_FACT)",
+      "Voiture Peugeot 205 de 1991 (INVENTED_FACT)"
     ],
     "unknown_facts": [],
     "contradictions": []

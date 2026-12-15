@@ -73,6 +73,8 @@ DOCUMENT_CATEGORIES = {
     },
 }
 
+DOCUMENT_TYPES = set().union(*DOCUMENT_CATEGORIES.values())
+
 LINK_REGISTRY = {
     # code: label, description, qualifiers, catégories de documents, écart d'âge (année de naissance du contact - celle du propriétaire), nom de famille partagé
     "FATHER":   {"label": "père", "desc": "père de la personne principale",
@@ -217,3 +219,21 @@ TOPIC_CATEGORIES = {
 }
 
 TOPICS = set().union(*TOPIC_CATEGORIES.values())          # 62 thèmes
+
+MACHINE_ROLES = {
+    "NONE":             "n'apparaît pas dans l'ordinateur",
+    "ADDRESS_BOOK":     "simple fiche de coordonnées",
+    "CORRESPONDENT":    "échange régulier de courriers ou de courriels",
+    "SUBJECT":          "les documents parlent de la personne (dossiers, listes, notes)",
+    "TECH_HELPER":      "aide à installer, utiliser ou réparer la machine",
+    "TECH_PROVIDER":    "a fourni, vendu ou installé la machine, le modem ou le compte Internet",
+    "FILE_SUPPLIER":    "donne des fichiers au propriétaire (disquettes, pièces jointes)",
+    "FILE_RECIPIENT":   "reçoit des fichiers ou copies du propriétaire (disquettes, pièces jointes)",
+    "PRINT_RECIPIENT":  "reçoit des impressions (bulletins, lettres, listes)",
+    "COLLABORATOR":     "travaille avec le propriétaire sur des documents communs",
+    "COMMISSIONER":     "demande des documents au propriétaire (courriers, comptes, textes)",
+    "KNOWLEDGE_SOURCE": "source de modèles, de conseils ou de contenus",
+    "GAME_PARTNER":     "partage des jeux ou des parties",
+    "SHARED_USER":      "utilise aussi la machine du propriétaire",
+    "BACKUP_HOLDER":    "garde une copie des sauvegardes ou des documents importants",
+}

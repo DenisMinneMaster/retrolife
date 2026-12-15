@@ -47,22 +47,27 @@ def load_all_modules():
     return result
 
 
-parametres = {}
-parametres["test"] = "False"
-parametres["quiet"] = "False"
-parametres["CONFIG_FILE"] = APP_CONFIG_FILE
+parameters = {}
+parameters["quiet"] = "False"
+parameters["CONFIG_FILE"] = APP_CONFIG_FILE
+parameters["DEBUG_MODE"] = "True" # set back to False
+parameters["DEBUG_MODE_SET_FILES"] = "True" # set back to False
 for arg in sys.argv[1:]:
     if "=" in arg:
         clef, valeur = arg.split("=", 1)
-        parametres[clef] = valeur
+        parameters[clef] = valeur
+    if arg =="DEBUG_MODE":
+        parameters["DEBUG_MODE"] = "True"
+    if arg =="DEBUG_MODE_SET_FILES":
+        parameters["DEBUG_MODE_SET_FILES"] = "True"
 #    if arg =="DROP_LAST_PHASE":
-#        parametres["DROP_LAST_PHASE"] = "True"    
+#        parameters["DROP_LAST_PHASE"] = "True"    
 #
 #    if arg =="CLEAN_LAST_PHASE":
-#        parametres["CLEAN_LAST_PHASE"] = "True"  
+#        parameters["CLEAN_LAST_PHASE"] = "True"  
 
-parametres["project"] = "fathertest"
-if("project" not in parametres):
+parameters["project"] = "fathertest"
+if("project" not in parameters):
     print("------------------------------------------------------------")
     print("Project param is not set!")
     print("test  : test mode.  does not ask to IA ")
@@ -71,30 +76,37 @@ if("project" not in parametres):
     print("")
     exit()
 
-config = Config(parametres["CONFIG_FILE"])
+config = Config(parameters["CONFIG_FILE"])
 
 modules_list = load_all_modules()
 
 project = AppProject()
 project.log_file.write(APP_NAME + " - v " + APP_VERSION)
-project.log_file.write("parametres : ")
-project.log_file.write(str(parametres))
+project.log_file.write("parameters : ")
+project.log_file.write(str(parameters))
 project.set_tmp_var("app_data_folder", APP_DATA_FOLDER)
-project.set_tmp_var("app_run_params", parametres)
-project.set_tmp_var("app_quiet_mode", parametres["quiet"])
-project.set_tmp_var("app_test_mode", parametres["test"])
+project.set_tmp_var("app_run_params", parameters)
+project.set_tmp_var("app_quiet_mode", parameters["quiet"])
+project.set_tmp_var("app_debug_mode", False)
+if(parameters["DEBUG_MODE"] == "True"):
+    project.set_tmp_var("app_debug_mode", True)
+
+project.set_tmp_var("app_debug_mode_set_files", False)
+if(((parameters["DEBUG_MODE_SET_FILES"] == "True")) and (project.get_tmp_var("app_debug_mode") == False)):
+    project.set_tmp_var("app_debug_mode_set_files", True)
+
 project.set_tmp_var("config_file", config)
 
 #project.test_ia("codegenerator")
 
-print("project : " + str(parametres["project"]))
-if not (("quiet" in parametres) and (parametres["quiet"] == "True")):
-    if (project.project_exist(parametres["project"]) == False):
-        reponse = input("project named " + parametres["project"] + " does not exist. create? ")
+print("project : " + str(parameters["project"]))
+if not (("quiet" in parameters) and (parameters["quiet"] == "True")):
+    if (project.project_exist(parameters["project"]) == False):
+        reponse = input("project named " + parameters["project"] + " does not exist. create? ")
         if reponse.lower() != "y":
             print("Aborting...")
             exit()
-        project.create_project(parametres["project"])    
+        project.create_project(parameters["project"])    
         exit()
 
 for module in modules_list:
@@ -102,8 +114,8 @@ for module in modules_list:
     print("found module " + module_txt)   
     project.log_file.write("found module " + module_txt)
 
-print("loading project " + parametres["project"] + "...")
-project.load_project(parametres["project"])
+print("loading project " + parameters["project"] + "...")
+project.load_project(parameters["project"])
 
 print("project loaded.  Starting modules...")
 for module in modules_list:

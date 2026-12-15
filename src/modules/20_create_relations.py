@@ -5,6 +5,7 @@ from app_project import AppProject
 from person_tools import *
 #from p_inv_search import *
 from person_life import *
+from typing import Optional
 from relation_spec_data import *
 import re
 #from relation_spec import *
@@ -13,7 +14,7 @@ import re
 class CreateRelations(AppBaseModule):
     DEFAULT_DESCRIPTION = "Creating main computer owner"
     MODULE_ORDER = 20
-    MODULE_ENABLED = False
+    MODULE_ENABLED = True
     REQUEST_FILE = "relation_request.txt"
     EMPTY_TEMPLATE = "relation_empty.txt"
     REQUEST_TYPE = "codegenerator"
@@ -21,8 +22,8 @@ class CreateRelations(AppBaseModule):
     BATCH_NUMBER_KEY = "batch_number"
     MAX_PASS_COUNT = 10
 
-    def __init__():
-        super.__init__()
+    #def __init__(self):
+    #    super.__init__()
         
 
     def execute_treatment(self) -> bool:
@@ -71,12 +72,12 @@ class CreateRelations(AppBaseModule):
         if(self._app_project.get_var(batch_num_key) == None):
             self._app_project.set_var(batch_num_key, 1)
 
-        while(self.batch_work_to_do_count() != 0):
+        while(self.batch_work_to_do_count(relation_list) != 0):
             item_count, person_list_txt = self.get_batch_person_list(relation_list)
             if(item_count == 0 ):
                 break
             batch_num = self._app_project.get_var(batch_num_key)
-            total_item_to_do = self.batch_work_to_do_count()
+            total_item_to_do = self.batch_work_to_do_count(relation_list)
             batch_total = batch_num
             if (total_item_to_do > item_count):
                 batch_total += 1
@@ -86,20 +87,28 @@ class CreateRelations(AppBaseModule):
             request_text = request_text.replace("{{MACHINE_CONSTRAINTS}}", machine_constraints)
             request_text = request_text.replace("{{OWNER_BIRTH_YEAR}}", owner_birth_year) 
 
-            request_text = request_text.replace("{{BATCH_SIZE}}", item_count)
-            request_text = request_text.replace("{{BATCH_NUMBER}}", batch_num)
-            request_text = request_text.replace("{{BATCH_TOTAL}}", batch_total)
+            request_text = request_text.replace("{{BATCH_SIZE}}", str(item_count))
+            request_text = request_text.replace("{{BATCH_NUMBER}}", str(batch_num))
+            request_text = request_text.replace("{{BATCH_TOTAL}}", str(batch_total))
 
             request_text = request_text.replace("{{PERSONS}}", person_list_txt)
 
             request_text = request_text.replace("{{OUTPUT_FORMAT}}", output_format_text)
 
             pass_count = 0  #MAX_PASS_COUNT
-            no_error = True
+            no_error = False
             while (not no_error):
                 self.module_write("pass : " + str(pass_count))
                 no_error = True
-                result = ia_gest.send_request(self.REQUEST_TYPE, request_text)
+                debug_filename = "debug/relation_batch_" + str(batch_num) + ".txt"
+                self.module_write("debug_mode : " + str(self._app_project.get_tmp_var("app_debug_mode")))
+                if(self._app_project.get_tmp_var("app_debug_mode") == False):
+                    result = ia_gest.send_request(self.REQUEST_TYPE, request_text)
+                else:
+                    with open(debug_filename, "r", encoding="utf-8") as f:
+                        result = f.read()
+                with open(debug_filename, "w", encoding="utf-8") as f:
+                    f.write(result)
                 errors = self.validate_relation_list(result)
                 pass_count += 1
                 if(errors):
@@ -109,6 +118,7 @@ class CreateRelations(AppBaseModule):
                         return False
             batch_num += 1
             self._app_project.set_var(batch_num_key, batch_num)
+        exit()    
         return True
         
     def to_do(self, app_project : AppProject) -> int:
@@ -133,7 +143,7 @@ class CreateRelations(AppBaseModule):
                     return item_count, result
         return item_count, result       
 
-    def batch_work_to_do_count(self) -> int:
+    def batch_work_to_do_count(self, relation_list) -> int:
         result = 0
         for relation_list_item in relation_list:
             label = self.get_module_name() + "_" + relation_list_item["person_id"]
@@ -149,11 +159,11 @@ class CreateRelations(AppBaseModule):
         pass
 
     def get_qualifier_list_txt(self) -> str:
-        link_registry = self.LINK_REGISTRY
+        link_registry = LINK_REGISTRY
         result = ""
         for key, value in link_registry.items():
             result_item = ""
-            qualifier_list = value[key]["qualifiers"]
+            qualifier_list = value["qualifiers"]
             for data_item in qualifier_list:
                 if (result_item != ""):
                     result_item += " | "

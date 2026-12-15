@@ -12,6 +12,7 @@ class CreatePerson(AppBaseModule):
     MODULE_ENABLED = True
     REQUEST_FILE = "request_person_life.txt"
     EMPTY_TEMPLATE = "person_life_empty.txt"
+    DEBUG_FILE_NAME = "debug/persontest.txt"
     REQUEST_TYPE = "codegenerator"
     MAX_PASS_COUNT = 10
 
@@ -44,11 +45,16 @@ class CreatePerson(AppBaseModule):
         while(no_error == False):
             self.module_write("pass : " + str(pass_count))
             no_error = True
-            result = ia_gest.send_request(self.REQUEST_TYPE, request_text)
-            #with open("persontest.txt", "a", encoding="utf-8") as f:
-            #    f.write(result)
-            #with open("persontest.txt", "r", encoding="utf-8") as f:
-            #    result = f.read()
+            if(self._app_project.get_tmp_var("DEBUG_MODE") == False):
+                result = ia_gest.send_request(self.REQUEST_TYPE, request_text)
+            else:
+                with open(self.DEBUG_FILE_NAME, "r", encoding="utf-8") as f:
+                    result = f.read()
+            if(self._app_project.get_tmp_var("app_debug_mode_set_files")):
+                with open(self.DEBUG_FILE_NAME, "w", encoding="utf-8") as f:
+                    f.write(result)
+            
+
 
             dict_data_person = json.loads(result)
             # dict_data_person = normalize(profile)               # ramène les objets complets à leur ID (voir plus haut)
