@@ -1,0 +1,416 @@
+{
+  "contacts": [
+    {
+      "slot_id": "P_INV_001",
+      "person": {
+        "name_hint": "Henri Lambert",
+        "sex": "M",
+        "birth_year": 1900,
+        "residence_hint": "Wellin",
+        "description": "Paysan propriétaire de la ferme 'Le Champ du Bois', père d'Antoine, décédé en 1985 à 85 ans. Homme de terre rude mais juste, très attaché aux traditions rurales."
+      },
+      "link": {
+        "type": "FATHER",
+        "qualifiers": ["BIOLOGICAL"],
+        "status": "DECEASED",
+        "start": "1933",
+        "origin": "Naissance d'Antoine à Tellin, lien filial biologique.",
+        "closeness": 4,
+        "tone": "AFFECTIONATE",
+        "address": {
+          "owner_to_person": { "form": "Papa", "pronoun": "TU" },
+          "person_to_owner": { "form": "Mon fils", "pronoun": "TU" }
+        },
+        "shared_context": {
+          "summary": "Relation filiale solide marquée par le travail à la ferme et la transmission de la foi.",
+          "recurring_topics": ["FAMILY_HISTORY", "NATURE_AND_GARDEN", "BELIEFS"],
+          "sensitive_topics": ["DEBT", "INHERITANCE"],
+          "meeting": { "place": "Cimetière de Tellin", "frequency": "YEARLY" }
+        },
+        "communication": {
+          "channels": [{ "channel": "NONE", "frequency": "NEVER" }],
+          "contact_details_needed": []
+        },
+        "computer": {
+          "importance": "RARE",
+          "document_types": ["PHOTO", "FAMILY_TREE"],
+          "machine_role": "SUBJECT"
+        }
+      }
+    },
+    {
+      "slot_id": "P_INV_002",
+      "person": {
+        "name_hint": "Marie Dubois",
+        "sex": "F",
+        "birth_year": 1905,
+        "residence_hint": "Tellin",
+        "description": "Ménagère très pieuse, mère d'Antoine, décédée en 1992 à 87 ans. A soutenu la vocation sacerdotale de son fils par la prière et l'exemple quotidien."
+      },
+      "link": {
+        "type": "MOTHER",
+        "qualifiers": ["BIOLOGICAL"],
+        "status": "DECEASED",
+        "start": "1933",
+        "origin": "Naissance d'Antoine, lien filial biologique.",
+        "closeness": 5,
+        "tone": "AFFECTIONATE",
+        "address": {
+          "owner_to_person": { "form": "Maman", "pronoun": "TU" },
+          "person_to_owner": { "form": "Mon Antoine", "pronoun": "TU" }
+        },
+        "shared_context": {
+          "summary": "Relation fusionnelle, la mère a façonné la piété et la vocation du fils.",
+          "recurring_topics": ["BELIEFS", "FAMILY_HISTORY", "FOOD"],
+          "sensitive_topics": ["GRIEF", "AGING"],
+          "meeting": { "place": "Cimetière de Tellin", "frequency": "YEARLY" }
+        },
+        "communication": {
+          "channels": [{ "channel": "NONE", "frequency": "NEVER" }],
+          "contact_details_needed": []
+        },
+        "computer": {
+          "importance": "RARE",
+          "document_types": ["PHOTO", "LETTER"],
+          "machine_role": "SUBJECT"
+        }
+      }
+    },
+    {
+      "slot_id": "P_INV_003",
+      "person": {
+        "name_hint": "Jeanne Lambert",
+        "sex": "F",
+        "birth_year": 1930,
+        "residence_hint": "Wellin",
+        "description": "Sœur aînée d'Antoine, agricultrice retraitée à Wellin, mariée à Albert Dubois. Gère l'intendance du presbytère et organise les vacances annuelles à De Panne. Très proche, présence quasi maternelle."
+      },
+      "link": {
+        "type": "SIBLING",
+        "qualifiers": ["FULL", "ELDER"],
+        "status": "ACTIVE",
+        "start": "1933",
+        "origin": "Frère et sœur nés dans la même famille paysanne à Tellin.",
+        "closeness": 5,
+        "tone": "WARM",
+        "address": {
+          "owner_to_person": { "form": "Jeanne", "pronoun": "TU" },
+          "person_to_owner": { "form": "Toine", "pronoun": "TU" }
+        },
+        "shared_context": {
+          "summary": "Complicité de toute une vie, elle veille sur lui comme une seconde mère.",
+          "recurring_topics": ["FAMILY", "HEALTH", "FOOD", "LOCAL_NEWS", "TRAVEL"],
+          "sensitive_topics": ["AGING", "INHERITANCE"],
+          "meeting": { "place": "Presbytère ou ferme de Wellin", "frequency": "WEEKLY" }
+        },
+        "communication": {
+          "channels": [
+            { "channel": "VISIT", "frequency": "WEEKLY" },
+            { "channel": "PHONE", "frequency": "WEEKLY" },
+            { "channel": "LETTER", "frequency": "MONTHLY" },
+            { "channel": "GREETING_CARD", "frequency": "YEARLY" }
+          ],
+          "contact_details_needed": ["POSTAL_ADDRESS", "PHONE"]
+        },
+        "computer": {
+          "importance": "REGULAR",
+          "document_types": ["LETTER", "PHOTO", "RECIPE", "TRAVEL_PLAN"],
+          "machine_role": "CORRESPONDENT"
+        }
+      }
+    },
+    {
+      "slot_id": "P_INV_004",
+      "person": {
+        "name_hint": "Marguerite Lambert",
+        "sex": "F",
+        "birth_year": 1938,
+        "residence_hint": "Namur",
+        "description": "Sœur cadette d'Antoine, institutrice retraitée habitant Namur. Gère les affaires administratives et bancaires du curé, lui rend visite chaque semaine. Relation intellectuelle et protectrice."
+      },
+      "link": {
+        "type": "SIBLING",
+        "qualifiers": ["FULL", "YOUNGER"],
+        "status": "ACTIVE",
+        "start": "1938",
+        "origin": "Frère et sœur, elle a 5 ans de moins, scolarité commune au village.",
+        "closeness": 4,
+        "tone": "AFFECTIONATE",
+        "address": {
+          "owner_to_person": { "form": "Marguerite", "pronoun": "TU" },
+          "person_to_owner": { "form": "Toine", "pronoun": "TU" }
+        },
+        "shared_context": {
+          "summary": "Elle compense ses lacunes administratives, lui offre une présence familiale régulière.",
+          "recurring_topics": ["MONEY", "TAXES_AND_ADMIN", "HEALTH", "CULTURE", "FAMILY"],
+          "sensitive_topics": ["DEBT", "PROPERTY"],
+          "meeting": { "place": "Presbytère de Tellin", "frequency": "WEEKLY" }
+        },
+        "communication": {
+          "channels": [
+            { "channel": "VISIT", "frequency": "WEEKLY" },
+            { "channel": "PHONE", "frequency": "WEEKLY" },
+            { "channel": "LETTER", "frequency": "MONTHLY" }
+          ],
+          "contact_details_needed": ["POSTAL_ADDRESS", "PHONE"]
+        },
+        "computer": {
+          "importance": "REGULAR",
+          "document_types": ["ACCOUNTING_SHEET", "OFFICIAL_LETTER", "BUDGET_SHEET", "SCANNED_DOCUMENT"],
+          "machine_role": "COLLABORATOR"
+        }
+      }
+    },
+    {
+      "slot_id": "P_INV_005",
+      "person": {
+        "name_hint": "Pierre Lambert",
+        "sex": "M",
+        "birth_year": 1940,
+        "residence_hint": "Charleroi",
+        "description": "Frère cadet d'Antoine, ouvrier métallurgiste à Charleroi, célibataire, décédé d'un cancer du poumon en 1995 à 55 ans. Relation distante mais marquée par une affection retenue."
+      },
+      "link": {
+        "type": "SIBLING",
+        "qualifiers": ["FULL", "YOUNGER"],
+        "status": "DECEASED",
+        "start": "1940",
+        "origin": "Frère cadet, né 7 ans après Antoine, parcours de vie divergent (usine vs prêtrise).",
+        "closeness": 2,
+        "tone": "RESPECTFUL",
+        "address": {
+          "owner_to_person": { "form": "Pierre", "pronoun": "TU" },
+          "person_to_owner": { "form": "Monsieur l'Abbé", "pronoun": "VOUS" }
+        },
+        "shared_context": {
+          "summary": "Fraternité silencieuse, peu de contacts mais respect mutuel et prière pour son âme.",
+          "recurring_topics": ["WORK", "HEALTH", "FAMILY_HISTORY"],
+          "sensitive_topics": ["GRIEF", "ADDICTION"],
+          "meeting": { "place": "Cimetière de Charleroi ou Tellin", "frequency": "YEARLY" }
+        },
+        "communication": {
+          "channels": [{ "channel": "NONE", "frequency": "NEVER" }],
+          "contact_details_needed": []
+        },
+        "computer": {
+          "importance": "RARE",
+          "document_types": ["PHOTO", "LETTER"],
+          "machine_role": "SUBJECT"
+        }
+      }
+    },
+    {
+      "slot_id": "P_INV_006",
+      "person": {
+        "name_hint": "Marie Martin",
+        "sex": "F",
+        "birth_year": 1942,
+        "residence_hint": "Tellin (presbytère)",
+        "description": "Gouvernante au presbytère depuis 1985, devenue amie de confiance et confidente. Gère le ménage, la lessive, la cuisine, les courses. Traite Antoine comme un frère, présence quotidienne indispensable."
+      },
+      "link": {
+        "type": "FRIEND",
+        "qualifiers": ["COMMUNITY", "WORK"],
+        "status": "ACTIVE",
+        "start": "1985-09",
+        "origin": "Embauchée comme gouvernante, relation évoluée vers amitié filiale et confiance totale.",
+        "closeness": 5,
+        "tone": "WARM",
+        "address": {
+          "owner_to_person": { "form": "Marie", "pronoun": "TU" },
+          "person_to_owner": { "form": "Monsieur le Curé", "pronoun": "VOUS" }
+        },
+        "shared_context": {
+          "summary": "Partenaire de vie quotidienne, elle connaît ses habitudes, sa santé, ses paroissiens.",
+          "recurring_topics": ["FOOD", "HEALTH", "LOCAL_NEWS", "COMMUNITY", "CHILDREN"],
+          "sensitive_topics": ["MONEY", "SECRETS"],
+          "meeting": { "place": "Presbytère (cuisine, bureau)", "frequency": "DAILY" }
+        },
+        "communication": {
+          "channels": [
+            { "channel": "VISIT", "frequency": "DAILY" },
+            { "channel": "PHONE", "frequency": "DAILY" },
+            { "channel": "LETTER", "frequency": "RARE" }
+          ],
+          "contact_details_needed": ["PHONE"]
+        },
+        "computer": {
+          "importance": "MAJOR",
+          "document_types": ["ACCOUNTING_SHEET", "LIST", "TIMETABLE", "MAILING_LIST", "INVOICE", "RECIPE"],
+          "machine_role": "COLLABORATOR"
+        }
+      }
+    },
+    {
+      "slot_id": "P_INV_007",
+      "person": {
+        "name_hint": "François Dupont",
+        "sex": "M",
+        "birth_year": 1945,
+        "residence_hint": "Sohier",
+        "description": "Curé de la paroisse voisine de Sohier, ami proche depuis le séminaire (même promotion). Confident, partenaire de cartes, de voyages et de vin de messe. Soutien moral et technique occasionnel."
+      },
+      "link": {
+        "type": "COLLEAGUE",
+        "qualifiers": ["SAME_ORGANIZATION", "FORMER"],
+        "status": "ACTIVE",
+        "start": "1978-09",
+        "origin": "Même promotion au séminaire de Namur, ordonnés ensemble en 1962, ministères voisins depuis 1978.",
+        "closeness": 5,
+        "tone": "AFFECTIONATE",
+        "address": {
+          "owner_to_person": { "form": "François", "pronoun": "TU" },
+          "person_to_owner": { "form": "Antoine", "pronoun": "TU" }
+        },
+        "shared_context": {
+          "summary": "Fraternité sacerdotale de 40 ans, partage des joies et peines du ministère rural.",
+          "recurring_topics": ["BELIEFS", "WORK", "LOCAL_HISTORY", "TRAVEL", "FOOD", "HEALTH"],
+          "sensitive_topics": ["CONFLICT", "AGING"],
+          "meeting": { "place": "Presbytère de Tellin ou Sohier", "frequency": "WEEKLY" }
+        },
+        "communication": {
+          "channels": [
+            { "channel": "VISIT", "frequency": "WEEKLY" },
+            { "channel": "PHONE", "frequency": "WEEKLY" },
+            { "channel": "LETTER", "frequency": "MONTHLY" },
+            { "channel": "EMAIL", "frequency": "MONTHLY" }
+          ],
+          "contact_details_needed": ["POSTAL_ADDRESS", "PHONE", "EMAIL"]
+        },
+        "computer": {
+          "importance": "REGULAR",
+          "document_types": ["EMAIL_THREAD", "SPEECH_TEXT", "REFERENCE_TEXT", "PHOTO"],
+          "machine_role": "CORRESPONDENT"
+        }
+      }
+    },
+    {
+      "slot_id": "P_INV_008",
+      "person": {
+        "name_hint": "Michel Martin",
+        "sex": "M",
+        "birth_year": 1955,
+        "residence_hint": "Tellin",
+        "description": "Curé de la paroisse de Tellin (collègue plus jeune, dynamique), neveu de Marie Martin (gouvernante). Aide Antoine pour l'informatique, relation respectueuse et fraternelle, transmission progressive."
+      },
+      "link": {
+        "type": "COLLEAGUE",
+        "qualifiers": ["SAME_ORGANIZATION", "SUBORDINATE"],
+        "status": "ACTIVE",
+        "start": "1990-09",
+        "origin": "Nommé vicaire puis curé de Tellin, lien familial avec la gouvernante, collaboration quotidienne.",
+        "closeness": 4,
+        "tone": "RESPECTFUL",
+        "address": {
+          "owner_to_person": { "form": "Michel", "pronoun": "TU" },
+          "person_to_owner": { "form": "Monsieur le Curé", "pronoun": "VOUS" }
+        },
+        "shared_context": {
+          "summary": "Collaboration intergénérationnelle, il assure la relève technique et pastorale.",
+          "recurring_topics": ["TECHNOLOGY", "WORK", "COMMUNITY", "EDUCATION", "LOCAL_NEWS"],
+          "sensitive_topics": ["CONFLICT", "CAREER"],
+          "meeting": { "place": "Presbytère (bureau)", "frequency": "DAILY" }
+        },
+        "communication": {
+          "channels": [
+            { "channel": "VISIT", "frequency": "DAILY" },
+            { "channel": "PHONE", "frequency": "DAILY" },
+            { "channel": "EMAIL", "frequency": "WEEKLY" },
+            { "channel": "INSTANT_MESSAGING", "frequency": "WEEKLY" }
+          ],
+          "contact_details_needed": ["PHONE", "EMAIL"]
+        },
+        "computer": {
+          "importance": "MAJOR",
+          "document_types": ["INSTALLER", "MACRO_OR_TEMPLATE", "DATABASE_FILE", "REPORT", "WEB_BOOKMARKS"],
+          "machine_role": "TECH_HELPER"
+        }
+      }
+    },
+    {
+      "slot_id": "P_INV_009",
+      "person": {
+        "name_hint": "Gérard Desmet",
+        "sex": "M",
+        "birth_year": 1948,
+        "residence_hint": "Wellin",
+        "description": "Bourgmestre de Wellin (PSC/CDH), voisin (maison face à la mairie). Relation cordiale, collaboration pour les fêtes, écoles, voirie, CPAS. Respect mutuel entre deux piliers de la commune."
+      },
+      "link": {
+        "type": "NEIGHBOR",
+        "qualifiers": ["NEXT_DOOR", "COMMUNITY_MEMBER"],
+        "status": "ACTIVE",
+        "start": "1978-09",
+        "origin": "Voisins depuis l'arrivée d'Antoine comme curé de Tellin, collaboration institutionnelle naturelle.",
+        "closeness": 3,
+        "tone": "FORMAL",
+        "address": {
+          "owner_to_person": { "form": "Monsieur le Bourgmestre", "pronoun": "VOUS" },
+          "person_to_owner": { "form": "Monsieur le Curé", "pronoun": "VOUS" }
+        },
+        "shared_context": {
+          "summary": "Partenariat laïc/ecclésial pour le bien commun du village, au-delà des convictions.",
+          "recurring_topics": ["COMMUNITY", "LOCAL_NEWS", "POLITICS", "SOCIAL_CAUSES", "CELEBRATIONS"],
+          "sensitive_topics": ["LAW_AND_JUSTICE", "PROPERTY"],
+          "meeting": { "place": "Mairie ou presbytère", "frequency": "MONTHLY" }
+        },
+        "communication": {
+          "channels": [
+            { "channel": "VISIT", "frequency": "MONTHLY" },
+            { "channel": "PHONE", "frequency": "MONTHLY" },
+            { "channel": "LETTER", "frequency": "QUARTERLY" },
+            { "channel": "EMAIL", "frequency": "QUARTERLY" }
+          ],
+          "contact_details_needed": ["POSTAL_ADDRESS", "PHONE", "EMAIL"]
+        },
+        "computer": {
+          "importance": "RARE",
+          "document_types": ["OFFICIAL_LETTER", "MEETING_NOTES", "TIMETABLE"],
+          "machine_role": "CORRESPONDENT"
+        }
+      }
+    },
+    {
+      "slot_id": "P_INV_010",
+      "person": {
+        "name_hint": "Antoine Simon",
+        "sex": "M",
+        "birth_year": 1950,
+        "residence_hint": "Tellin",
+        "description": "Médecin traitant du village depuis 1980, suit le diabète, l'hypertension et l'arthrose d'Antoine. Se déplace au presbytère si immobilisé. Relation amicale professionnelle, confiance médicale totale."
+      },
+      "link": {
+        "type": "HEALTH_PROFESSIONAL",
+        "qualifiers": ["GENERAL_PRACTITIONER"],
+        "status": "ACTIVE",
+        "start": "1980-01",
+        "origin": "Médecin de famille du village, devient le médecin personnel d'Antoine à son arrivée.",
+        "closeness": 3,
+        "tone": "RESPECTFUL",
+        "address": {
+          "owner_to_person": { "form": "Docteur", "pronoun": "VOUS" },
+          "person_to_owner": { "form": "Monsieur le Curé", "pronoun": "VOUS" }
+        },
+        "shared_context": {
+          "summary": "Suivi médical régulier dans le cadre du ministère, relation de confiance et humanité.",
+          "recurring_topics": ["HEALTH", "AGING", "MEDICAL_NOTE", "FOOD", "WEATHER"],
+          "sensitive_topics": ["DEATH", "ADDICTION", "MENTAL_WELLBEING"],
+          "meeting": { "place": "Presbytère ou cabinet médical", "frequency": "MONTHLY" }
+        },
+        "communication": {
+          "channels": [
+            { "channel": "VISIT", "frequency": "MONTHLY" },
+            { "channel": "PHONE", "frequency": "WEEKLY" },
+            { "channel": "LETTER", "frequency": "QUARTERLY" }
+          ],
+          "contact_details_needed": ["POSTAL_ADDRESS", "PHONE"]
+        },
+        "computer": {
+          "importance": "RARE",
+          "document_types": ["MEDICAL_NOTE", "PRESCRIPTION", "INSURANCE_DOCUMENT"],
+          "machine_role": "KNOWLEDGE_SOURCE"
+        }
+      }
+    }
+  ]
+}

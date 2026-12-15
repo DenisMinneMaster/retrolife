@@ -107,8 +107,9 @@ class CreateRelations(AppBaseModule):
                 else:
                     with open(debug_filename, "r", encoding="utf-8") as f:
                         result = f.read()
-                with open(debug_filename, "w", encoding="utf-8") as f:
-                    f.write(result)
+                if(self._app_project.get_tmp_var("app_debug_mode_set_files")):        
+                    with open(debug_filename, "w", encoding="utf-8") as f:
+                        f.write(result)
                 errors = self.validate_relation_list(result)
                 pass_count += 1
                 if(errors):
