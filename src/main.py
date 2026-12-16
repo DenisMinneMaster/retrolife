@@ -50,8 +50,8 @@ def load_all_modules():
 parameters = {}
 parameters["quiet"] = "False"
 parameters["CONFIG_FILE"] = APP_CONFIG_FILE
-parameters["DEBUG_MODE"] = "False" # set back to False
-parameters["DEBUG_MODE_SET_FILES"] = "True" # set back to False
+parameters["DEBUG_MODE"] = "True" # set back to False
+parameters["DEBUG_MODE_SET_FILES"] = "False" # set back to False
 for arg in sys.argv[1:]:
     if "=" in arg:
         clef, valeur = arg.split("=", 1)

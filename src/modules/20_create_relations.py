@@ -117,6 +117,13 @@ class CreateRelations(AppBaseModule):
                     if(pass_count >= self.MAX_PASS_COUNT):
                         self.module_write("too many tries -> aborting !")
                         return False
+                    
+            #label = self.get_user_relation_status_label(relation_list_item["person_id"])
+            #status = self._app_project.get_var(label)
+            data = json.loads(result)
+            for contac_item in data["contact"]:
+                label = self.get_user_relation_status_label(relation_list_item["person_id"])
+                status = self._app_project.get_var(label)
             batch_num += 1
             self._app_project.set_var(batch_num_key, batch_num)
         exit()    
@@ -129,7 +136,8 @@ class CreateRelations(AppBaseModule):
         result : str = ""
         item_count = 0
         for relation_list_item in relation_list:
-            label = self.get_module_name() + "_" + relation_list_item["person_id"]
+            #label = self.get_module_name() + "_" + relation_list_item["person_id"]
+            label = self.get_user_relation_status_label(relation_list_item["person_id"])
             status = self._app_project.get_var(label)
             if(not status):
                 rel_person_txt = ""
@@ -143,6 +151,10 @@ class CreateRelations(AppBaseModule):
                 if(item_count >= self.BATCH_SIZE):
                     return item_count, result
         return item_count, result       
+
+    def get_user_relation_status_label(self, person_id):
+        label = self.get_module_name() + "_" + person_id
+        status = self._app_project.get_var(label)
 
     def batch_work_to_do_count(self, relation_list) -> int:
         result = 0
