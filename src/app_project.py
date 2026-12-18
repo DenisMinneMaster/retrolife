@@ -29,6 +29,7 @@ class AppProject():
         self.relationship_manager : RelationshipManager | None = None
         self._relations = None
         self.owner_id = ""
+        self.relations = None
         self.person_file : str = ""
         self.person_config_file : MachineConfig | None = ""
         #self.person_life_list = None
@@ -86,7 +87,7 @@ class AppProject():
         self.group_relationships = None
         if (self.relationship_manager_filename != None):
             if(self.relationship_manager_filename != ""):
-                self.relationship_manager = RelationshipManager(self, self._relations)
+                self.relationship_manager = RelationshipManager(self, self.relations)
                 file_to_load = os.path.join(self.project_folder, self.STORY_FOLDER, self.relationship_manager_filename)
                 self.relationship_manager.load_file(file_to_load)
         if(self.load_person_base_data() == False):
@@ -101,7 +102,7 @@ class AppProject():
         filename = os.path.join(self.APP_DATA_FOLDER, self.RELATION_FILE)
         try:
             with open(filename, "r", encoding="utf-8") as file:
-                self._relations = json.load(file)
+                self.relations = json.load(file)
         except Exception as e:
             print(str(e))
             exit()
@@ -123,7 +124,7 @@ class AppProject():
         self.init_log_file()
         relationship_manager_filename_to_load = os.path.join(self.project_folder, self.STORY_FOLDER, self.RELATION_FILE)
         self.relationship_manager_filename = self.RELATION_FILE
-        self.relationship_manager = RelationshipManager(self, self._relations)
+        self.relationship_manager = RelationshipManager(self, self.relations)
         # self.relationship_manager.save_file(relationship_manager_filename_to_load)
         self.save_project()
         return True
@@ -306,3 +307,12 @@ class AppProject():
     def person_config_file(self, value: MachineConfig) -> None:
         self._person_config_file = value
 
+    @property
+    def relations(self):
+        """Getter de l'objet relations."""
+        return self._relations
+
+    @relations.setter
+    def relations(self, value):
+        """Setter de l'objet relations."""
+        self._relations = value

@@ -1,4 +1,3 @@
-
 from copy import deepcopy
 
 
@@ -10,6 +9,10 @@ class Relationship:
 
     Les données sont fournies sous forme de dictionnaire Python
     et peuvent être récupérées avec to_dict().
+
+    type_relations : dictionnaire de catégories, chacune associant
+    un type de relation à son type réciproque, par exemple :
+        {"famille": {"parent": "enfant", "enfant": "parent"}}
     """
 
     SCHEMA_VERSION = 1
@@ -40,7 +43,8 @@ class Relationship:
     SHEET_LEVELS = {"SEED", "SIMPLE", "COMPLEX"}
     SHEET_STATUSES = {"TODO", "DONE", "LOCKED"}
 
-    def __init__(self, type_relations: dict):
+    # CORRECTION : le paramètre `data` manquait dans la signature
+    def __init__(self, data: dict, type_relations: dict):
         if not isinstance(data, dict):
             raise TypeError("Relationship attend un dictionnaire.")
 
@@ -100,6 +104,10 @@ class Relationship:
 
         link = links[0]
 
+        # CORRECTION : on vérifie que link est bien un dictionnaire
+        if not isinstance(link, dict):
+            raise ValueError("links[0] doit être un dictionnaire.")
+
         for field in ("id", "from", "to", "type"):
             if not isinstance(link.get(field), str):
                 raise ValueError(f"Champ links[0].{field} invalide.")
@@ -134,12 +142,126 @@ class Relationship:
                 self.FREQUENCIES,
                 "communication.channels.frequency"
             )
-        #validation type    
-        if not self.is_valid_type(self.type):
+
+        # Validation du type
+        # CORRECTION : self.type n'existait pas (propriété ajoutée plus bas)
+        if not self.is_valid_type(link["type"]):
             raise ValueError(
-                f"Type de relation invalide : {self.type}"
+                f"Type de relation invalide : {link['type']}"
             )
+
         return True
+
+    # ---------------------------------------------------------
+    # CHARGEMENT DEPUIS IA
+    # ---------------------------------------------------------
+
+    @classmethod
+    def from_slot(cls, slot: dict, owner_id: str, type_relations: dict):
+        """
+        Construit une instance Relationship à partir d'un slot externe.
+
+        Args:
+            slot: dictionnaire contenant slot_id, person et link.
+            owner_id: identifiant de la personne propriétaire.
+            type_relations: dictionnaire des types de relations.
+
+        Returns:
+            Relationship: instance construite et validée.
+        """
+
+        if not isinstance(slot, dict):
+            raise TypeError("slot doit être un dictionnaire.")
+
+        if not isinstance(owner_id, str):
+            raise TypeError("owner_id doit être une chaîne.")
+
+        person_data = deepcopy(slot.get("person", {}))
+        link_data = deepcopy(slot.get("link", {}))
+
+        if not person_data or not link_data:
+            raise ValueError("Le slot doit contenir person et link.")
+
+        slot_id = slot.get("slot_id")
+
+        if not isinstance(slot_id, str):
+            raise ValueError("slot_id doit être une chaîne.")
+
+        # Identifiant de la personne associée.
+        # Dans ce format, on utilise le slot_id comme identifiant provisoire.
+        person_id = slot_id
+
+        # Construction de la personne
+        person = {
+            "name_hint": person_data.get("name_hint"),
+            "sex": person_data.get("sex"),
+            "birth_year": person_data.get("birth_year"),
+            "residence_hint": person_data.get("residence_hint"),
+            "description": person_data.get("description"),
+
+            # Valeurs par défaut attendues par Relationship
+            "sheet_level": "SIMPLE",
+            "sheet_status": "TODO"
+        }
+
+        # Conversion du lien
+        link = {
+            "id": slot_id,
+
+            "from": owner_id,
+            "to": person_id,
+
+            "type": link_data.get("type"),
+
+            "status": link_data.get("status"),
+            "tone": link_data.get("tone"),
+            "closeness": link_data.get("closeness"),
+
+            "start": link_data.get("start"),
+            "end": link_data.get("end"),
+
+            "origin": link_data.get("origin"),
+            "locked": False,
+
+            "qualifiers": deepcopy(
+                link_data.get("qualifiers", [])
+            ),
+
+            "address": deepcopy(
+                link_data.get("address", {})
+            ),
+
+            "shared_context": deepcopy(
+                link_data.get("shared_context", {})
+            ),
+
+            "communication": deepcopy(
+                link_data.get("communication", {})
+            ),
+
+            "computer": deepcopy(
+                link_data.get("computer", {})
+            ),
+
+            "history": []
+        }
+
+        # Construction de la structure interne
+        data = {
+            "schema_version": cls.SCHEMA_VERSION,
+            "owner_id": owner_id,
+
+            "persons": {
+                person_id: person
+            },
+
+            "links": [link]
+        }
+
+        return cls(
+            data=data,
+            type_relations=type_relations
+        )
 
     # ---------------------------------------------------------
     # ACCÈS AUX DONNÉES
@@ -178,14 +300,29 @@ class Relationship:
         return self._data["links"][0].get(field)
 
     def _set(self, field, value):
-        old_value = self._get(field)
-        self._data["links"][0][field] = value
+        link = self._data["links"][0]
+        existed = field in link
+        old_value = link.get(field)
+        link[field] = value
 
         try:
             self.validate()
         except Exception:
-            self._data["links"][0][field] = old_value
+            # CORRECTION : on restaure aussi l'absence de la clé
+            if existed:
+                link[field] = old_value
+            else:
+                del link[field]
             raise
+
+    # CORRECTION : propriété `type` ajoutée (utilisée par la validation)
+    @property
+    def type(self):
+        return self._get("type")
+
+    @type.setter
+    def type(self, value):
+        self._set("type", value)
 
     @property
     def status(self):
@@ -280,12 +417,13 @@ class Relationship:
         return deepcopy(self._get("qualifiers"))
 
     def add_qualifier(self, qualifier):
-        qualifiers = self._get("qualifiers")
+        # CORRECTION : setdefault évite un crash si la clé est absente
+        qualifiers = self._data["links"][0].setdefault("qualifiers", [])
         if qualifier not in qualifiers:
             qualifiers.append(qualifier)
 
     def remove_qualifier(self, qualifier):
-        qualifiers = self._get("qualifiers")
+        qualifiers = self._data["links"][0].setdefault("qualifiers", [])
         if qualifier in qualifiers:
             qualifiers.remove(qualifier)
 
@@ -306,7 +444,7 @@ class Relationship:
             "reason": reason
         }
 
-        self._get("history").append(entry)
+        self._data["links"][0].setdefault("history", []).append(entry)
 
     # ---------------------------------------------------------
     # CONTEXTE PARTAGÉ
@@ -317,7 +455,7 @@ class Relationship:
         return deepcopy(self._get("shared_context"))
 
     def update_shared_context(self, **kwargs):
-        self._get("shared_context").update(kwargs)
+        self._data["links"][0].setdefault("shared_context", {}).update(kwargs)
 
     # ---------------------------------------------------------
     # COMMUNICATION
@@ -331,7 +469,8 @@ class Relationship:
         self._check_enum(channel, self.CHANNELS, "channel")
         self._check_enum(frequency, self.FREQUENCIES, "frequency")
 
-        channels = self._get("communication")["channels"]
+        communication = self._data["links"][0].setdefault("communication", {})
+        channels = communication.setdefault("channels", [])
 
         channels.append({
             "channel": channel,
@@ -362,16 +501,18 @@ class Relationship:
     # RELATION
     # ---------------------------------------------------------
 
-    def is_valid_type(self, type_relations: str) -> bool:
+    # CORRECTION : le paramètre s'appelait type_relations mais le corps
+    # utilisait relation_type (NameError) ; noms harmonisés.
+    def is_valid_type(self, relation_type: str) -> bool:
         return any(
             relation_type in relations
             for relations in self._type_relations.values()
         )
 
-    def get_reciprocal(self, type_relations: str) -> str:
+    def get_reciprocal(self, relation_type: str) -> str:
         for relations in self._type_relations.values():
             if relation_type in relations:
-                return relations[type_relations]
+                return relations[relation_type]
 
         raise ValueError(
             f"Type de relation inconnu : {relation_type}"

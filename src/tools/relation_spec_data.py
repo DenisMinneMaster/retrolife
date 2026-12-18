@@ -73,71 +73,69 @@ DOCUMENT_CATEGORIES = {
     },
 }
 
-DOCUMENT_TYPES = set().union(*DOCUMENT_CATEGORIES.values())
-
 LINK_REGISTRY = {
     # code: label, description, qualifiers, catégories de documents, écart d'âge (année de naissance du contact - celle du propriétaire), nom de famille partagé
-    "FATHER":   {"label": "père", "desc": "père de la personne principale",
+    "FATHER":   {"label": "père", "desc": "père de la personne principale", "inverse": ["CHILD"],
                  "qualifiers": ["BIOLOGICAL", "ADOPTIVE", "STEP"],
                  "categories": {"CORRESPONDENCE", "PERSONAL", "FINANCIAL", "ADMINISTRATIVE", "MEDIA"},
                  "age": (-45, -18), "surname": True},
-    "MOTHER":   {"label": "mère", "desc": "mère de la personne principale",
+    "MOTHER":   {"label": "mère", "desc": "mère de la personne principale", "inverse": ["CHILD"],
                  "qualifiers": ["BIOLOGICAL", "ADOPTIVE", "STEP"],
                  "categories": {"CORRESPONDENCE", "PERSONAL", "FINANCIAL", "ADMINISTRATIVE", "MEDIA"},
                  "age": (-42, -16), "surname": False},
-    "SPOUSE":   {"label": "conjoint(e)", "desc": "époux ou épouse de la personne principale",
+    "SPOUSE":   {"label": "conjoint(e)", "desc": "époux ou épouse de la personne principale", "inverse": ["SPOUSE"],
                  "qualifiers": ["CURRENT", "FORMER", "WIDOWED"],
                  "categories": set(DOCUMENT_CATEGORIES) - {"EDUCATION"},
                  "age": (-12, 12), "surname": False},
-    "PARTNER":  {"label": "partenaire", "desc": "compagnon ou compagne, hors mariage",
+    "PARTNER":  {"label": "partenaire", "desc": "compagnon ou compagne, hors mariage", "inverse": ["PARTNER"],
                  "qualifiers": ["CURRENT", "FORMER", "COHABITING"],
                  "categories": set(DOCUMENT_CATEGORIES) - {"EDUCATION"},
                  "age": (-12, 12), "surname": False},
-    "CHILD":    {"label": "enfant", "desc": "fils ou fille de la personne principale",
+    "CHILD":    {"label": "enfant", "desc": "fils ou fille de la personne principale", "inverse": ["FATHER", "MOTHER"],
                  "qualifiers": ["BIOLOGICAL", "ADOPTIVE", "STEP", "ADULT", "MINOR"],
                  "categories": {"CORRESPONDENCE", "PERSONAL", "MEDIA", "EDUCATION", "TECHNICAL", "FINANCIAL"},
                  "age": (18, 45), "surname": True},
-    "SIBLING":  {"label": "frère ou soeur", "desc": "frère ou sœur de la personne principale",
+    "SIBLING":  {"label": "frère ou soeur", "desc": "frère ou sœur de la personne principale", "inverse": ["SIBLING"],
                  "qualifiers": ["FULL", "HALF", "STEP", "ELDER", "YOUNGER"],
                  "categories": {"CORRESPONDENCE", "PERSONAL", "MEDIA", "TECHNICAL", "FINANCIAL"},
                  "age": (-12, 12), "surname": True},
-    "GRANDPARENT": {"label": "grand-parent", "desc": "grand-père ou grand-mère",
+    "GRANDPARENT": {"label": "grand-parent", "desc": "grand-père ou grand-mère", "inverse": ["GRANDCHILD"],
                  "qualifiers": ["PATERNAL", "MATERNAL"],
                  "categories": {"CORRESPONDENCE", "PERSONAL"},
                  "age": (-90, -45), "surname": False},
-    "GRANDCHILD": { "label": "petit-enfant","desc": "Petit-fils ou petite-fille de la personne principale",
+    "GRANDCHILD": { "label": "petit-enfant","desc": "Petit-fils ou petite-fille de la personne principale", "inverse": ["GRANDPARENT"],
                  "qualifiers": ["BIOLOGICAL","ADOPTIVE","STEP", "PATERNAL","MATERNAL","MINOR","ADULT"],
                  "categories": {"CORRESPONDENCE","PERSONAL","MEDIA","EDUCATION","FINANCIAL","ADMINISTRATIVE"},
                  "age": (30, 75), "surname": False},
-    "OTHER_RELATIVE": {"label": "autre parent", "desc": "oncle, tante, cousin, neveu, beau-frère, etc.",
+    "OTHER_RELATIVE": {"label": "autre parent", "desc": "oncle, tante, cousin, neveu, beau-frère, etc.", "inverse": ["OTHER_RELATIVE"],
                  "qualifiers": ["UNCLE_AUNT", "COUSIN", "NEPHEW_NIECE", "IN_LAW", "GODPARENT", "GODCHILD"],
                  "categories": {"CORRESPONDENCE", "PERSONAL", "MEDIA"},
                  "age": (-40, 40), "surname": False},
-    "FRIEND":   {"label": "ami", "desc": "ami proche ou de longue date",
+    "FRIEND":   {"label": "ami", "desc": "ami proche ou de longue date", "inverse": ["FRIEND"],
                  "qualifiers": ["CHILDHOOD", "SCHOOL", "UNIVERSITY", "MILITARY", "WORK", "LEISURE", "NEIGHBORHOOD", "COMMUNITY", "ONLINE"],
                  "categories": {"CORRESPONDENCE", "PERSONAL", "MEDIA", "TECHNICAL"},
                  "age": (-15, 15), "surname": False},
-    "NEIGHBOR": {"label": "voisin", "desc": "personne habitant à proximité",
+    "NEIGHBOR": {"label": "voisin", "desc": "personne habitant à proximité", "inverse": ["NEIGHBOR"],
                  "qualifiers": ["NEXT_DOOR", "SAME_STREET", "SAME_BUILDING", "FORMER"],
                  "categories": {"CORRESPONDENCE", "PERSONAL", "ADMINISTRATIVE"},
                  "age": (-30, 30), "surname": False},
-    "COLLEAGUE": {"label": "collègue", "desc": "personne travaillant avec la personne principale",
+    "COLLEAGUE": {"label": "collègue", "desc": "personne travaillant avec la personne principale", "inverse": ["COLLEAGUE"],
                  "qualifiers": ["SAME_TEAM", "SAME_ORGANIZATION", "OTHER_ORGANIZATION", "SUPERIOR", "SUBORDINATE", "FORMER", "VOLUNTEER"],
                  "categories": {"CORRESPONDENCE", "PROFESSIONAL", "ADMINISTRATIVE", "TECHNICAL"},
                  "age": (-25, 25), "surname": False},
-    "CLIENT_OR_PROVIDER": {"label": "client ou fournisseur", "desc": "relation commerciale",
+    "CLIENT_OR_PROVIDER": {"label": "client ou fournisseur", "desc": "relation commerciale", "inverse": ["CLIENT_OR_PROVIDER"],
                  "qualifiers": ["CLIENT", "SUPPLIER", "CONTRACTOR", "LANDLORD", "TENANT"],
                  "categories": {"CORRESPONDENCE", "PROFESSIONAL", "ADMINISTRATIVE", "FINANCIAL"},
                  "age": (-30, 30), "surname": False},
-    "TEACHER_OR_STUDENT": {"label": "enseignant ou élève", "desc": "relation d'enseignement",
+    "TEACHER_OR_STUDENT": {"label": "enseignant ou élève", "desc": "relation d'enseignement", "inverse": ["TEACHER_OR_STUDENT"],
                  "qualifiers": ["TEACHER", "STUDENT", "MENTOR", "TRAINER"],
                  "categories": {"CORRESPONDENCE", "EDUCATION", "PERSONAL"},
                  "age": (-35, 35), "surname": False},
-    "HEALTH_PROFESSIONAL": {"label": "médecin", "desc": "personne qui soigne ou suit la personne principale",
+    "HEALTH_PROFESSIONAL": {"label": "médecin", "desc": "personne qui soigne ou suit la personne principale", "inverse": ["ACQUAINTANCE"],
                  "qualifiers": ["GENERAL_PRACTITIONER", "SPECIALIST", "DENTIST", "PHYSIOTHERAPIST", "PHARMACIST", "NURSE"],
                  "categories": {"CORRESPONDENCE", "PERSONAL", "ADMINISTRATIVE", "FINANCIAL"},
                  "age": (-25, 10), "surname": False},
-    "ACQUAINTANCE": {"label": "connaissance", "desc": "relation occasionnelle, sans grande intimité",
+    "ACQUAINTANCE": {"label": "connaissance", "desc": "relation occasionnelle, sans grande intimité", "inverse": ["ACQUAINTANCE"],
                  "qualifiers": ["COMMUNITY_MEMBER", "SHOPKEEPER", "CLUB_MEMBER", "ADMINISTRATION", "SERVICE_PROVIDER", "FAMILY_FRIEND", "FORMER_CLASSMATE"],
                  "categories": {"CORRESPONDENCE", "PERSONAL", "ADMINISTRATIVE"},
                  "age": (-30, 30), "surname": False},
@@ -237,3 +235,80 @@ MACHINE_ROLES = {
     "SHARED_USER":      "utilise aussi la machine du propriétaire",
     "BACKUP_HOLDER":    "garde une copie des sauvegardes ou des documents importants",
 }
+
+
+DOCUMENT_CATEGORIES = {
+    "CORRESPONDENCE": {
+        "LETTER",              # courrier personnel ou formel
+        "EMAIL_THREAD",        # échange de courriels
+        "CHAT_LOG",            # historique de messagerie instantanée / forum
+        "GREETING_CARD",       # carte de voeux, faire-part, invitation
+        "FAX",                 # télécopie envoyée ou reçue
+        "ADDRESS_ENTRY",       # fiche de carnet d'adresses
+        "MAILING_LIST",        # liste de diffusion, étiquettes d'adresses
+    },
+    "ADMINISTRATIVE": {
+        "FORM",                # formulaire rempli
+        "CONTRACT",            # contrat, bail, convention
+        "INVOICE",             # facture, devis
+        "RECEIPT",             # reçu, ticket, preuve de paiement
+        "CERTIFICATE",         # attestation, certificat
+        "TAX_DOCUMENT",        # déclaration, avis d'imposition
+        "INSURANCE_DOCUMENT",  # dossier d'assurance, sinistre
+        "OFFICIAL_LETTER",     # courrier d'administration ou de commune
+    },
+    "FINANCIAL": {
+        "BUDGET_SHEET",        # budget, suivi de dépenses
+        "ACCOUNTING_SHEET",    # comptabilité d'une activité ou d'une association
+        "LOAN_FILE",           # prêt, remboursement
+        "PAYSLIP",             # fiche de paie
+        "STOCK_LIST",          # inventaire, liste de stock
+    },
+    "PROFESSIONAL": {
+        "REPORT",              # rapport, compte rendu, procès-verbal
+        "PRESENTATION",        # exposé, diaporama
+        "SPEECH_TEXT",         # discours, homélie, toast, texte de cérémonie
+        "MEETING_NOTES",       # notes de réunion
+        "PROJECT_FILE",        # plan, planning, cahier des charges
+        "CLIENT_FILE",         # fiche client, dossier suivi
+        "PRICE_LIST",          # tarifs, catalogue
+        "TIMETABLE",           # planning, horaire de service, agenda
+        "CV",                  # curriculum vitae, lettre de motivation
+    },
+    "EDUCATION": {
+        "COURSE_NOTES",        # notes de cours
+        "ASSIGNMENT",          # devoir, travail, mémoire
+        "EXERCISE_SHEET",      # exercices, corrigés
+        "REFERENCE_TEXT",      # extrait de livre, article recopié, citation
+    },
+    "PERSONAL": {
+        "NOTES",               # notes libres sur la personne
+        "DIARY",               # journal intime, carnet
+        "POEM_OR_STORY",       # texte littéraire, poème, récit
+        "LIST",                # liste de courses, de tâches, de cadeaux
+        "RECIPE",              # recette
+        "MEDICAL_NOTE",        # rendez-vous, ordonnance, suivi de santé
+        "FAMILY_TREE",         # généalogie
+        "TRAVEL_PLAN",         # itinéraire, horaires, réservations
+        "COLLECTION_CATALOG",  # inventaire de collection
+        "HOBBY_FILE",          # fiche liée à un loisir (jardin, pêche, musique…)
+        "WILL_OR_LEGACY",      # testament, volontés, partage
+    },
+    "MEDIA": {
+        "PHOTO",               # image numérisée ou d'appareil photo numérique
+        "DRAWING",             # dessin fait dans Paint ou similaire
+        "SCANNED_DOCUMENT",    # document numérisé
+        "AUDIO_FILE",          # son, musique
+        "VIDEO_FILE",          # vidéo
+    },
+    "TECHNICAL": {
+        "INSTALLER",           # programme, pilote, utilitaire reçu ou donné
+        "FLOPPY_BACKUP",       # sauvegarde sur disquette ou support externe
+        "GAME_FILE",           # jeu, sauvegarde de jeu
+        "WEB_BOOKMARKS",       # favoris, pages enregistrées
+        "MACRO_OR_TEMPLATE",   # modèle de document, macro
+        "DATABASE_FILE",       # base de données personnelle
+    },
+}
+
+DOCUMENT_TYPES = set().union(*DOCUMENT_CATEGORIES.values())

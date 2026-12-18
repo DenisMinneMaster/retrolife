@@ -7,6 +7,7 @@ from person_tools import *
 from person_life import *
 from typing import Optional
 from relation_spec_data import *
+from relationship import *
 import re
 #from relation_spec import *
 #( LINK_REGISTRY, DOCUMENT_CATEGORIES, TOPIC_CATEGORIES, MACHINE_ROLES,)
@@ -121,9 +122,11 @@ class CreateRelations(AppBaseModule):
             #label = self.get_user_relation_status_label(relation_list_item["person_id"])
             #status = self._app_project.get_var(label)
             data = json.loads(result)
-            for contac_item in data["contact"]:
-                label = self.get_user_relation_status_label(relation_list_item["person_id"])
-                status = self._app_project.get_var(label)
+            relations = self._app_project.relations
+            for contac_item in data["contacts"]:
+                relation = Relationship.from_slot(contac_item, main_person_id, relations)# from_slot
+                label = self.get_user_relation_status_label(contac_item["person_id"])
+                self._app_project.set_var(label, "DONE")
             batch_num += 1
             self._app_project.set_var(batch_num_key, batch_num)
         exit()    
